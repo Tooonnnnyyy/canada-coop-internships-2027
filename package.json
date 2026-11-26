@@ -1,0 +1,10 @@
+{
+  "name": "canada-coop-internships-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Canada co-op, internship and new-grad roles, read from employers' public job boards.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "node scripts/build.mjs", "test": "node --test" }
+}

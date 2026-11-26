@@ -1,0 +1,24 @@
+name: Add a company
+description: Ask for an employer to be added to the list.
+title: "Add company: "
+labels: ["add-company"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The list reads employers' own public job boards (Greenhouse, Lever, Ashby). Tell us the company and where its jobs are listed. Do not include personal information.
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+      placeholder: Example Inc.
+    validations:
+      required: true
+  - type: input
+    id: careers_url
+    attributes:
+      label: Careers page URL
+      description: The page where the company lists its jobs. A direct link to its Greenhouse, Lever or Ashby board is best.
+      placeholder: https://example.com/careers
+    validations:
+      required: true
