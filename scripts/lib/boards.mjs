@@ -77,3 +77,65 @@ export async function pool(items, limit, fn) {
     while (i < items.length) { const item = items[i++]; await fn(item); }
   }));
 }
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+/* ----------------------------------------------------------- SmartRecruiters */
+// https://api.smartrecruiters.com/v1/companies/<id>/postings?country=ca&limit=100&offset=N  (public, no sign-in).
+// An unknown company id answers 200 with zero postings, so "no postings" is treated as a failure when verifying an entry.
+
+export const SR_MAX_PAGES = 15;
+const SR_ID = /^[A-Za-z0-9][A-Za-z0-9_.-]{0,99}$/;
+export const validSmartRecruiters = c => SR_ID.test(c?.id ?? '');
+
+export function parseSmartRecruitersPage(c, body) {
+  if (!Array.isArray(body?.content)) throw new Error('no content array');
+  return body.content.filter(j => j && typeof j.id === 'string' && /^[A-Za-z0-9_-]+$/.test(j.id)).map(j => {
+    const l = j.location ?? {};
+    const country = String(l.country ?? '').toLowerCase();
+    return {
+      title: typeof j.name === 'string' ? j.name : '',
+      url: `https://jobs.smartrecruiters.com/${encodeURIComponent(c.id)}/${j.id}`,
+      locations: [[l.city, l.region, country === 'ca' ? 'Canada' : l.country].filter(x => typeof x === 'string' && x).join(', ')],
+      dept: [j.department?.label, j.function?.label].filter(x => typeof x === 'string' && x).join(' / '),
+      posted: day(j.releasedDate),
+    };
+  });
+}
+
+export async function fetchSmartRecruiters(c, { timeoutMs = 25_000, fetchImpl = fetch, delayMs = 250 } = {}) {
+  if (!validSmartRecruiters(c)) throw new Error('bad smartrecruiters entry');
+  const out = [];
+  for (let page = 0; page < SR_MAX_PAGES; page++) {
+    if (page) await sleep(delayMs);
+    const res = await fetchImpl(`https://api.smartrecruiters.com/v1/companies/${encodeURIComponent(c.id)}/postings?country=ca&limit=100&offset=${page * 100}`, {
+      signal: AbortSignal.timeout(timeoutMs), redirect: 'error', headers: { accept: 'application/json', 'user-agent': UA },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const body = await res.json();
+    out.push(...parseSmartRecruitersPage(c, body));
+    if (!body.content.length || (page + 1) * 100 >= (body.totalFound ?? 0)) break;
+  }
+  return out;
+}
+
+/* ----------------------------------------------------------------- dispatch */
+
+/** Stable id of a board entry, whichever system it is on. */
+export function boardKey(c) {
+  if (c.ats === 'smartrecruiters') return `smartrecruiters:${c.id}`;
+  return `${c.ats}:${c.token}`;
+}
+
+/** Hosts a posting of this board may legitimately link to (its own system). */
+export function boardOwnHosts(c) {
+  if (c.ats === 'greenhouse') return ['boards.greenhouse.io', 'job-boards.greenhouse.io', 'job-boards.eu.greenhouse.io', 'boards.eu.greenhouse.io'];
+  if (c.ats === 'lever') return ['jobs.lever.co', 'jobs.eu.lever.co'];
+  if (c.ats === 'ashby') return ['jobs.ashbyhq.com'];
+  return ['jobs.smartrecruiters.com'];
+}
+
+export async function fetchAny(c, opts) {
+  if (c.ats === 'smartrecruiters') return fetchSmartRecruiters(c, opts);
+  return fetchBoard(c, opts);
+}

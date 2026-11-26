@@ -55,6 +55,11 @@ test('fields', () => {
   for (const [t, field] of Object.entries(f)) assert.equal(classifyField(t), field, t);
 });
 
+test('research intern field depends on the employer', () => {
+  assert.equal(classifyField('Research Internship (Winter 2027)', '', 'Cohere'), 'Data/AI');
+  assert.notEqual(classifyField('Research Internship', '', 'Some Bank'), 'Data/AI');
+});
+
 test('terms', () => {
   assert.equal(extractTerm('Software Engineer Intern (Summer 2027)'), 'Summer 2027');
   assert.equal(extractTerm('Intern - Credit Risk, Winter 2027'), 'Winter 2027');

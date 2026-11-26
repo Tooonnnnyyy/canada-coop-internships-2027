@@ -8,10 +8,10 @@ Co-op/Intern roles in Canada, field: Hardware/Electrical.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Hardware Field Quality Engineer Intern (Summer 2027) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Stagiaire en ingénierie de la qualité terrain, matériel (été 2027) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Industrialization Engineer Intern (Summer 2027) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Stagiaire en ingénierie d'industrialisation (été 2027) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002) |
+| [Lyft](https://job-boards.greenhouse.io/lyft) | Hardware Field Quality Engineer Intern \(Summer 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
+| [Lyft](https://job-boards.greenhouse.io/lyft) | Stagiaire en ingénierie de la qualité terrain, matériel \(été 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) |
+| [Lyft](https://job-boards.greenhouse.io/lyft) | Industrialization Engineer Intern \(Summer 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
+| [Lyft](https://job-boards.greenhouse.io/lyft) | Stagiaire en ingénierie d'industrialisation \(été 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Mechanical Engineering Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7991769003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Electrical Engineering Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-09 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
 

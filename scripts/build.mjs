@@ -6,7 +6,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fetchBoard, boardPublicUrl, pool } from './lib/boards.mjs';
+import { fetchAny, boardKey, boardOwnHosts, validSmartRecruiters, pool } from './lib/boards.mjs';
+import { cleanText, safeHttpsUrl, allowedHostsFor } from './lib/safe.mjs';
 import { canadianPlaces, isOttawaArea, classifyTitle, classifyField, extractTerm } from './lib/classify.mjs';
 import { renderAll } from './lib/render.mjs';
 
@@ -39,25 +40,46 @@ function placeText(places) {
 export function keep(company, postings) {
   const out = [];
   let canadian = 0;
+  const fallback = safeHttpsUrl(company.careersUrl);
+  // A posting may link to the board's own system or to a host that this employer's own board returned, nowhere else.
+  const allowed = allowedHostsFor(boardOwnHosts(company), postings.map(p => p.url).filter(Boolean));
   for (const p of postings) {
-    if (!p.title || !p.url) continue;
+    const title = cleanText(p.title);
+    if (!title || !p.url) continue;
     const places = canadianPlaces(p.locations);
     if (!places.length) continue;
     canadian++;
-    const cls = classifyTitle(p.title);
+    const cls = classifyTitle(title);
     if (!cls) continue;
+    const url = safeHttpsUrl(p.url, allowed) ?? fallback;
+    if (!url) continue;
     out.push({
-      company: company.name, boardKey: `${company.ats}:${company.token}`, careersUrl: company.careersUrl, title: p.title.replace(/\s+/g, ' ').trim(),
-      location: placeText(places), city: places[0].city, province: places[0].province ?? null, ottawa: isOttawaArea(places),
-      type: cls.type, field: classifyField(p.title, p.dept), term: extractTerm(`${p.title} ${p.locations.join(' ')}`),
-      url: p.url, posted: p.posted ?? null,
+      company: cleanText(company.name, 80), boardKey: boardKey(company), careersUrl: fallback ?? url, title,
+      location: cleanText(placeText(places), 120), city: cleanText(places[0].city, 60), province: places[0].province ?? null, ottawa: isOttawaArea(places),
+      type: cls.type, field: classifyField(title, p.dept, company.name), term: extractTerm(`${title} ${p.locations.join(' ')}`),
+      url, posted: p.posted ?? null,
     });
   }
   return { roles: out, canadian };
 }
 
+/** companies.json -> entries that are safe to use: known system, well-formed ids, https careers URL on a normal hostname. */
+export function loadCompanies(list) {
+  const ok = [];
+  for (const c of Array.isArray(list) ? list : []) {
+    const reason = !c || typeof c.name !== 'string' || !c.name.trim() ? 'no name'
+      : !safeHttpsUrl(c.careersUrl) ? 'careersUrl is not a plain https URL'
+      : c.ats === 'smartrecruiters' ? (validSmartRecruiters(c) ? null : 'bad smartrecruiters id')
+      : ['greenhouse', 'lever', 'ashby'].includes(c.ats) ? (/^[A-Za-z0-9][A-Za-z0-9 ._-]{0,99}$/.test(c.token ?? '') ? null : 'bad token')
+      : 'unknown ats';
+    if (reason) console.error(`ignore companies.json entry ${JSON.stringify(c?.name ?? c)}: ${reason}`);
+    else ok.push(c);
+  }
+  return ok;
+}
+
 async function main() {
-  const companies = read('companies.json', []);
+  const companies = loadCompanies(read('companies.json', []));
   const prev = read('data/roles.json', null);
   const baselineDate = prev?.meta?.baselineDate ?? today;
   const prevByKey = new Map((prev?.roles ?? []).map(r => [urlKey(r.url), r]));
@@ -65,10 +87,10 @@ async function main() {
   const results = [];
   await pool(companies, CONCURRENCY, async c => {
     try {
-      const postings = await fetchBoard(c);
+      const postings = await fetchAny(c);
       results.push({ c, ok: true, total: postings.length, ...keep(c, postings) });
     } catch (e) {
-      console.error(`skip ${c.name} (${c.ats}/${c.token}): ${e.message}`);
+      console.error(`skip ${c.name} (${boardKey(c)}): ${e.message}`);
       results.push({ c, ok: false, total: 0, roles: [], canadian: 0, error: String(e.message) });
     }
   });
@@ -76,7 +98,7 @@ async function main() {
   if (ok.length === 0) { console.error('no board answered; leaving files untouched'); process.exit(DRY ? 0 : 1); }
 
   // Roles of a board that failed this run stay as they were: an outage must not erase them or reset their dates.
-  const failedKeys = new Set(results.filter(r => !r.ok).map(r => `${r.c.ats}:${r.c.token}`));
+  const failedKeys = new Set(results.filter(r => !r.ok).map(r => boardKey(r.c)));
   const merged = new Map();
   for (const r of results.filter(x => x.ok).flatMap(x => x.roles)) {
     const key = urlKey(r.url);
@@ -84,6 +106,7 @@ async function main() {
     const old = prevByKey.get(key);
     merged.set(key, {
       ...r,
+      posted: old?.posted ?? r.posted,
       firstSeen: old?.firstSeen ?? r.posted ?? today,
       baseline: old ? !!old.baseline : !prev && !r.posted,
     });
@@ -112,7 +135,7 @@ async function main() {
   fs.mkdirSync(listsDir, { recursive: true });
   for (const f of fs.readdirSync(listsDir)) if (f.endsWith('.md') && !files[`lists/${f}`]) fs.unlinkSync(path.join(listsDir, f));
   for (const [p, text] of Object.entries(files)) write(p, text);
-  write('data/roles.json', `${JSON.stringify({ meta: { updatedAt: now.toISOString(), baselineDate, boards: stats.boards, boardsFailed: failed.map(f => `${f.c.ats}:${f.c.token}`) }, roles }, null, 1)}\n`);
+  write('data/roles.json', `${JSON.stringify({ meta: { updatedAt: now.toISOString(), baselineDate, boards: stats.boards, boardsFailed: failed.map(f => boardKey(f.c)) }, roles }, null, 1)}\n`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

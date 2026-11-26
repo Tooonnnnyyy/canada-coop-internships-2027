@@ -165,12 +165,16 @@ const PRODUCT_DESIGN = /\b(product (manager|management|design|designer|owner|ope
 const BUSINESS = /\b(bdr|sdr|financ(e|ial)|account(ing|ant|s)?|audit|tax|treasury|investment|investor|trading|trader|quant|risk|actuar(y|ial)|underwriting|credit|compliance|aml|fraud|legal|counsel|paralegal|marketing|sales|business|bd|biz dev|partnerships?|growth|revenue|strategy|consult(ing|ant)|operations|ops|people|hr|human resources|talent|recruit(ing|er)|communications?|content|social media|brand|customer|support|success|supply chain|procurement|logistics|administration|administrative|coordinator|analyst|associate|payments|lending|banking|wealth|portfolio|equity|research analyst|market|commercial|pricing|policy|government|public affairs|events?|community|education|training|enablement|operations)\b/i;
 
 /** Title (+ optional department/team text) -> one of the field names used in the lists. */
-export function classifyField(title, dept = '') {
+const AI_EMPLOYER = /^(cohere|anthropic|openai|waabi|perplexity|scale ai|deepgram|elevenlabs|sierra|decagon|harvey|cognition|glean|midjourney|stability ai|together ai|cerebras|tenstorrent|georgian|mistral|mila|vector institute|layer 6|borealis ai|character\.ai|abridge|modal|anyscale)\b/i;
+
+export function classifyField(title, dept = '', company = '') {
   const t = String(title ?? '');
   const d = String(dept ?? '');
   const both = `${t} ${d}`;
   const titleOnly = t.replace(/\b(d[e\u00e9]velopp\w*|logiciels?|informatique)\b/gi, 'software').replace(/\b(donn[e\u00e9]es)\b/gi, 'data').replace(/\bing[e\u00e9]nieur(e)?\b/gi, 'engineer').replace(/\bquantitative\b/gi, 'quant').replace(/\b(intern(ship)?|co-?op|student|new grad|graduate|junior|associate|summer|winter|fall|spring|20\d\d|early career|stagiaire)\b/gi, ' ');
   if (/\bproduct (manager|management|owner)\b/i.test(titleOnly) && !/\bengineer/i.test(titleOnly)) return 'Product/Design';
+  // "Research Internship" at an AI lab is machine-learning research; at a bank it is something else.
+  if (AI_EMPLOYER.test(String(company)) && /\bresearch\b/i.test(titleOnly) && !/\b(sales|marketing|policy|finance|legal|people|recruit)\b/i.test(titleOnly)) return 'Data/AI';
   // Software wins over hardware words that are really employer or product nouns ("Software Engineer, Hardware Systems" stays Hardware).
   if (/\b(firmware|embedded|hardware|electrical|electronics?|asic|fpga|rtl|vlsi|silicon|mechanical|mechatronics?|photonics?|optics|semiconductor|analog|antenna|circuit|pcb|aerospace|avionics|propulsion|mems|wafer|lidar|radar|mat[e\u00e9]riel|industriali[sz]ation|manufacturing)\b/i.test(titleOnly)) return 'Hardware/Electrical';
   if (/\b(machine learning|ml|ai|artificial intelligence|data scien(ce|tist)|data engineer(ing)?|data analy(st|tics)|analytics|deep learning|nlp|computer vision|llm|genai|research (scientist|engineer)|applied scientist|mlops|business intelligence|applied research|world models?|data)\b/i.test(titleOnly)) {

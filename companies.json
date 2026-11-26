@@ -6,6 +6,12 @@
   "careersUrl": "https://jobs.ashbyhq.com/1password"
  },
  {
+  "name": "AbbVie",
+  "ats": "smartrecruiters",
+  "id": "AbbVie",
+  "careersUrl": "https://careers.smartrecruiters.com/AbbVie"
+ },
+ {
   "name": "AbCellera",
   "ats": "greenhouse",
   "token": "abcellera",
@@ -112,6 +118,12 @@
   "ats": "greenhouse",
   "token": "block",
   "careersUrl": "https://job-boards.greenhouse.io/block"
+ },
+ {
+  "name": "Bosch",
+  "ats": "smartrecruiters",
+  "id": "BoschGroup",
+  "careersUrl": "https://careers.smartrecruiters.com/BoschGroup"
  },
  {
   "name": "Braze",
@@ -402,6 +414,12 @@
   "careersUrl": "https://job-boards.greenhouse.io/hootsuite"
  },
  {
+  "name": "Hootsuite",
+  "ats": "smartrecruiters",
+  "id": "Hootsuite",
+  "careersUrl": "https://careers.smartrecruiters.com/Hootsuite"
+ },
+ {
   "name": "Hopper",
   "ats": "ashby",
   "token": "hopper",
@@ -594,6 +612,12 @@
   "careersUrl": "https://jobs.lever.co/newton"
  },
  {
+  "name": "NielsenIQ",
+  "ats": "smartrecruiters",
+  "id": "NielsenIQ",
+  "careersUrl": "https://careers.smartrecruiters.com/NielsenIQ"
+ },
+ {
   "name": "Okta",
   "ats": "greenhouse",
   "token": "okta",
@@ -768,10 +792,22 @@
   "careersUrl": "https://jobs.ashbyhq.com/sentry"
  },
  {
+  "name": "ServiceNow",
+  "ats": "smartrecruiters",
+  "id": "ServiceNow",
+  "careersUrl": "https://careers.smartrecruiters.com/ServiceNow"
+ },
+ {
   "name": "Sezzle",
   "ats": "greenhouse",
   "token": "sezzle",
   "careersUrl": "https://job-boards.greenhouse.io/sezzle"
+ },
+ {
+  "name": "SGS",
+  "ats": "smartrecruiters",
+  "id": "SGS",
+  "careersUrl": "https://careers.smartrecruiters.com/SGS"
  },
  {
   "name": "Shakepay",
@@ -934,6 +970,12 @@
   "ats": "greenhouse",
   "token": "uberfreight",
   "careersUrl": "https://job-boards.greenhouse.io/uberfreight"
+ },
+ {
+  "name": "Ubisoft",
+  "ats": "smartrecruiters",
+  "id": "Ubisoft2",
+  "careersUrl": "https://careers.smartrecruiters.com/Ubisoft2"
  },
  {
   "name": "Unbounce",
