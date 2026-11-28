@@ -9,7 +9,7 @@ Every role currently on the list, A to Z by company.
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | Junior | 2026-11-21 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Continuous Delivery\) | Remote \(Canada\) | Junior | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8181185003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Search\) | Remote \(Canada\) | Junior | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
 | [Block](https://job-boards.greenhouse.io/block) | Applied Research Intern, Proactive Intelligence &amp; Customer World Models \(PhD / Graduate Co-op\) | Toronto, ON | Co-op/Intern | 2026-06-09 | [Apply](https://job-boards.greenhouse.io/block) |
@@ -35,11 +35,11 @@ Every role currently on the list, A to Z by company.
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Commercial Portfolio Management, BES, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-22 | [Apply](https://jobs.lever.co/eqbank/3688d6b9-8f17-406c-a89e-4e49fb408793) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Sales Operations &amp; Strategy Associate Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-21 | [Apply](https://jobs.lever.co/eqbank/5d1f6afc-24f2-4591-8986-acc67037cae7) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Credit Risk, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-15 | [Apply](https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3) |
-| [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 **New** | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
+| [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | AI/ML Engineer Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-07-14 | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) |
 | [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada - University Graduates \(AH-P\) \(P\) | Toronto, ON | New grad | 2026-09-17 | [Apply](https://www.hubspot.com/careers/jobs/8209830?gh_jid=8209830) |
 | [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada &amp; University Graduates \(AH-P\) \(P\) | Ontario | New grad | 2026-09-16 | [Apply](https://www.hubspot.com/careers/jobs/8174449?gh_jid=8174449) |
-| [Kabam](https://jobs.lever.co/kabam) | Accounting Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-19 **New** | [Apply](https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4) |
+| [Kabam](https://jobs.lever.co/kabam) | Accounting Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4) |
 | [Kabam](https://jobs.lever.co/kabam) | People Operations and Payroll Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-17 | [Apply](https://jobs.lever.co/kabam/83e8f972-f58a-4b88-bc9e-7a818b4f9a5b) |
 | [Kabam](https://jobs.lever.co/kabam) | Animateur Co-op | Montreal, QC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/56dfa7e6-147f-4df4-b56a-f2e3fe7f6780) |
 | [Kabam](https://jobs.lever.co/kabam) | Animation Co-Op | Montreal, QC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/50c031da-ca51-4914-8e7a-7aed72552d32) |

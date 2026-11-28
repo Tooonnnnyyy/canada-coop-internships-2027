@@ -8,7 +8,7 @@ All roles in Vancouver.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kabam](https://jobs.lever.co/kabam) | Accounting Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-19 **New** | [Apply](https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4) |
+| [Kabam](https://jobs.lever.co/kabam) | Accounting Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Kabam](https://jobs.lever.co/kabam) | People Operations and Payroll Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-17 | [Apply](https://jobs.lever.co/kabam/83e8f972-f58a-4b88-bc9e-7a818b4f9a5b) |
 | [Kabam](https://jobs.lever.co/kabam) | Community Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |

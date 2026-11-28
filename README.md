@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-11-26 17:29 EST** (America/Toronto) · **96 open roles** from 179 employers (71 co-op/intern, 9 new grad, 16 junior) · **7 new this week** · **2 in Ottawa–Gatineau**
+**Last checked: 2026-11-28 15:35 EST** (America/Toronto) · **96 open roles** from 179 employers (71 co-op/intern, 9 new grad, 16 junior) · **4 new this week** · **2 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -18,9 +18,6 @@ Roles first posted or first seen in the last 7 days.
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 **New** | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 **New** | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | Junior | 2026-11-21 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
-| [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 **New** | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
-| [Kabam](https://jobs.lever.co/kabam) | Accounting Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-19 **New** | [Apply](https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4) |
 
 ## Ottawa–Gatineau
 
@@ -74,7 +71,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 **New** | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
+| [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Master's Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | PhD Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Machine Learning Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138080) |
@@ -120,7 +117,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kabam](https://jobs.lever.co/kabam) | Accounting Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-19 **New** | [Apply](https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4) |
+| [Kabam](https://jobs.lever.co/kabam) | Accounting Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4) |
 | [Kabam](https://jobs.lever.co/kabam) | People Operations and Payroll Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-17 | [Apply](https://jobs.lever.co/kabam/83e8f972-f58a-4b88-bc9e-7a818b4f9a5b) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Facilities Management Co-op Student \(8 - 12 Months\) | Ontario | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161349759) |
 | [Kabam](https://jobs.lever.co/kabam) | Community Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
@@ -189,7 +186,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | --- | --- | --- | --- | --- | --- |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 **New** | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | Junior | 2026-11-21 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Continuous Delivery\) | Remote \(Canada\) | Junior | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8181185003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Search\) | Remote \(Canada\) | Junior | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |

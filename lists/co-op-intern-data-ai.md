@@ -8,7 +8,7 @@ Co-op/Intern roles in Canada, field: Data/AI.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 **New** | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
+| [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Master's Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | PhD Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Machine Learning Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138080) |
