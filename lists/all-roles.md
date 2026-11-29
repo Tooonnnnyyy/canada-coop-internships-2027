@@ -8,7 +8,7 @@ Every role currently on the list, A to Z by company.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | Junior | 2026-11-21 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | Junior | 2026-11-21 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Continuous Delivery\) | Remote \(Canada\) | Junior | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8181185003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Search\) | Remote \(Canada\) | Junior | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
