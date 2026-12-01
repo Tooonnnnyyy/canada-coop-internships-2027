@@ -4,7 +4,7 @@ Co-op/Intern roles in Canada, field: Business/Finance/Ops.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-18 roles. [Back to the main list](../README.md)
+16 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -17,10 +17,8 @@ Co-op/Intern roles in Canada, field: Business/Finance/Ops.
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern, Stress Testing, Risk Management | Toronto, ON | Co-op/Intern | 2026-11-09 | [Apply](https://jobs.lever.co/eqbank/1411252b-9a78-428f-917e-05ba38fa2c26) |
 | [Kabam](https://jobs.lever.co/kabam) | Game Project Coordinator Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-03 | [Apply](https://jobs.lever.co/kabam/df6fabf1-7bcf-4b1a-9103-530a0e855864) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Acquisition Strategy, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-22 | [Apply](https://jobs.lever.co/eqbank/2132199e-09af-4cf4-99b8-3e20744a0c8e) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Public Relations \(External Comms\) Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-05 | [Apply](https://jobs.lever.co/eqbank/4c22ff71-0543-4e3d-9cf9-79afc1d4e5a5) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Product Marketing Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-02 | [Apply](https://jobs.lever.co/eqbank/d2a1c83a-dc7a-4b4f-a159-98b21e6e0616) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Commercial Portfolio Management, BES, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-22 | [Apply](https://jobs.lever.co/eqbank/3688d6b9-8f17-406c-a89e-4e49fb408793) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Sales Operations &amp; Strategy Associate Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-21 | [Apply](https://jobs.lever.co/eqbank/5d1f6afc-24f2-4591-8986-acc67037cae7) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993736003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
