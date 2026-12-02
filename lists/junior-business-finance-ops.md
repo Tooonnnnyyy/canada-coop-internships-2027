@@ -8,6 +8,6 @@ Junior roles in Canada, field: Business/Finance/Ops.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-10-30 | [Apply](https://www.konrad.com/careers/job/8109166003?gh_jid=8109166003) |
+| [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 
 [Back to the main list](../README.md)

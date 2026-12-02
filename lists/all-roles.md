@@ -4,7 +4,7 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-95 roles. [Back to the main list](../README.md)
+90 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -13,11 +13,10 @@ Every role currently on the list, A to Z by company.
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Continuous Delivery\) | Remote \(Canada\) | Junior | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8181185003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Search\) | Remote \(Canada\) | Junior | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
 | [Block](https://job-boards.greenhouse.io/block) | Applied Research Intern, Proactive Intelligence &amp; Customer World Models \(PhD / Graduate Co-op\) | Toronto, ON | Co-op/Intern | 2026-06-09 | [Apply](https://job-boards.greenhouse.io/block) |
-| [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 **New** | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
+| [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Facilities Management Co-op Student \(8 - 12 Months\) | Ontario | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161349759) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Factory Automation Engineering Intern - New Grad Opportunity | Burlington, ON | Co-op/Intern | 2026-10-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000152918940) |
 | [Brex](https://job-boards.greenhouse.io/brex) | Brex Rotational Program | Vancouver, BC | New grad | 2026-10-02 | [Apply](https://www.brex.com/careers/8864170002?gh_jid=8864170002) |
-| [Carta](https://job-boards.greenhouse.io/carta) | Finance and Equity Analyst - Rotational Program | Toronto, ON | New grad | 2026-07-16 | [Apply](https://job-boards.greenhouse.io/carta/jobs/7807641003) |
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | DevOps Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) |
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | Software Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac) |
 | [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Payment Administrator \(Full-Time\) | Mississauga, ON | Junior | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6241879004) |
@@ -29,8 +28,6 @@ Every role currently on the list, A to Z by company.
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Product Management, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-11-04 | [Apply](https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Software Engineer, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Public Relations \(External Comms\) Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-05 | [Apply](https://jobs.lever.co/eqbank/4c22ff71-0543-4e3d-9cf9-79afc1d4e5a5) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Product Marketing Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-02 | [Apply](https://jobs.lever.co/eqbank/d2a1c83a-dc7a-4b4f-a159-98b21e6e0616) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Sales Operations &amp; Strategy Associate Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-21 | [Apply](https://jobs.lever.co/eqbank/5d1f6afc-24f2-4591-8986-acc67037cae7) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Credit Risk, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-15 | [Apply](https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
@@ -41,14 +38,14 @@ Every role currently on the list, A to Z by company.
 | [Kabam](https://jobs.lever.co/kabam) | People Operations and Payroll Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-17 | [Apply](https://jobs.lever.co/kabam/83e8f972-f58a-4b88-bc9e-7a818b4f9a5b) |
 | [Kabam](https://jobs.lever.co/kabam) | Animateur Co-op | Montreal, QC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/56dfa7e6-147f-4df4-b56a-f2e3fe7f6780) |
 | [Kabam](https://jobs.lever.co/kabam) | Animation Co-Op | Montreal, QC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/50c031da-ca51-4914-8e7a-7aed72552d32) |
-| [Kabam](https://jobs.lever.co/kabam) | Community Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
+| [Kabam](https://jobs.lever.co/kabam) | Community &amp; Growth Marketing Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
 | [Kabam](https://jobs.lever.co/kabam) | Product Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075) |
 | [Kabam](https://jobs.lever.co/kabam) | Project Coordinator Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-10 | [Apply](https://jobs.lever.co/kabam/d8ae6abe-4199-4e29-b732-980409820c19) |
 | [Kabam](https://jobs.lever.co/kabam) | Game Project Coordinator Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-03 | [Apply](https://jobs.lever.co/kabam/df6fabf1-7bcf-4b1a-9103-530a0e855864) |
 | [Kabam](https://jobs.lever.co/kabam) | Operations Product Manager Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-03 | [Apply](https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Software Engineering Intern \(January 2027\) | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-16 | [Apply](https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c) |
 | [Koho](https://jobs.ashbyhq.com/koho) | Junior Designer | Canada | Junior | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/koho/c92880e5-aad9-4fe1-8eb8-ba2785061246) |
-| [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-10-30 | [Apply](https://www.konrad.com/careers/job/8109166003?gh_jid=8109166003) |
+| [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Mobile Developer \(Entry Level\) | Toronto, ON | Junior | 2026-08-25 | [Apply](https://www.konrad.com/careers/job/7976082003?gh_jid=7976082003) |
@@ -96,10 +93,8 @@ Every role currently on the list, A to Z by company.
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Intern \(Summer\) | Toronto, ON | Co-op/Intern | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, New Grad | Toronto, ON | New grad | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8157838) |
 | [Telus Digital](https://jobs.ashbyhq.com/telus-digital) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-10-23 | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
-| [Veeva](https://jobs.lever.co/veeva) | Associate Release Engineer | Toronto, ON | Junior | 2026-11-24 **New** | [Apply](https://jobs.lever.co/veeva/f6e499fc-653c-4f62-aadf-5fd7396a50bd) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Quality Engineer | Toronto, ON | Junior | 2026-08-28 | [Apply](https://jobs.lever.co/veeva/7c9942bc-eaa5-482b-abd5-d525364e6484) |
-| [Veeva](https://jobs.lever.co/veeva) | Associate Product Manager - Network MDM | Toronto, ON | Junior | 2026-05-27 | [Apply](https://jobs.lever.co/veeva/f93df5c6-7b1f-4aa5-9f16-96a904302c3b) |
 | [Waabi](https://jobs.lever.co/waabi) | Safety Methodologies Internship/Co-op 2027 | Toronto, ON | Co-op/Intern | 2026-09-10 | [Apply](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f) |
 | [Waabi](https://jobs.lever.co/waabi) | 2027 Intern, PhD Research Scientist | Toronto, ON | Co-op/Intern | 2025-12-18 | [Apply](https://jobs.lever.co/waabi/62700386-b9db-4c78-aec3-5ef59cbe841e) |
 | [Waabi](https://jobs.lever.co/waabi) | Research Internship/Co-op | Toronto, ON | Co-op/Intern | 2025-12-18 | [Apply](https://jobs.lever.co/waabi/0fd4e30b-9bd1-4b53-9043-6088457363cb) |

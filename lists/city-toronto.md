@@ -4,18 +4,17 @@ All roles in Toronto.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-55 roles. [Back to the main list](../README.md)
+50 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Veeva](https://jobs.lever.co/veeva) | Associate Release Engineer | Toronto, ON | Junior | 2026-11-24 **New** | [Apply](https://jobs.lever.co/veeva/f6e499fc-653c-4f62-aadf-5fd7396a50bd) |
+| [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern, Stress Testing, Risk Management | Toronto, ON | Co-op/Intern | 2026-11-09 | [Apply](https://jobs.lever.co/eqbank/1411252b-9a78-428f-917e-05ba38fa2c26) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Product Design Intern | Toronto, ON | Co-op/Intern | 2026-11-05 | [Apply](https://stripe.com/jobs/search?gh_jid=8332683) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Product Management, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-11-04 | [Apply](https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1) |
-| [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-10-30 | [Apply](https://www.konrad.com/careers/job/8109166003?gh_jid=8109166003) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Master's Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | PhD Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
@@ -23,8 +22,6 @@ All roles in Toronto.
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Software Engineering Intern \(January 2027\) | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-16 | [Apply](https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Software Engineer, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Public Relations \(External Comms\) Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-05 | [Apply](https://jobs.lever.co/eqbank/4c22ff71-0543-4e3d-9cf9-79afc1d4e5a5) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Product Marketing Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-02 | [Apply](https://jobs.lever.co/eqbank/d2a1c83a-dc7a-4b4f-a159-98b21e6e0616) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Machine Learning Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138080) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
@@ -53,10 +50,8 @@ All roles in Toronto.
 | [Veeva](https://jobs.lever.co/veeva) | Associate Quality Engineer | Toronto, ON | Junior | 2026-08-28 | [Apply](https://jobs.lever.co/veeva/7c9942bc-eaa5-482b-abd5-d525364e6484) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Mobile Developer \(Entry Level\) | Toronto, ON | Junior | 2026-08-25 | [Apply](https://www.konrad.com/careers/job/7976082003?gh_jid=7976082003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant \(Spring 2027 Graduate Program\) | Toronto, ON | New grad (Spring 2027) | 2026-08-06 | [Apply](https://www.konrad.com/careers/job/7832032003?gh_jid=7832032003) |
-| [Carta](https://job-boards.greenhouse.io/carta) | Finance and Equity Analyst - Rotational Program | Toronto, ON | New grad | 2026-07-16 | [Apply](https://job-boards.greenhouse.io/carta/jobs/7807641003) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | AI/ML Engineer Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-07-14 | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) |
 | [Block](https://job-boards.greenhouse.io/block) | Applied Research Intern, Proactive Intelligence &amp; Customer World Models \(PhD / Graduate Co-op\) | Toronto, ON | Co-op/Intern | 2026-06-09 | [Apply](https://job-boards.greenhouse.io/block) |
-| [Veeva](https://jobs.lever.co/veeva) | Associate Product Manager - Network MDM | Toronto, ON | Junior | 2026-05-27 | [Apply](https://jobs.lever.co/veeva/f93df5c6-7b1f-4aa5-9f16-96a904302c3b) |
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | DevOps Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) |
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | Software Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac) |
 | [Cohere](https://jobs.ashbyhq.com/cohere) | Research Internship \(Winter 2027\) | Toronto, ON · Montreal, QC | Co-op/Intern (Winter 2027) | 2026-05-01 | [Apply](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) |

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-01T06:56:41.025Z",
+  "updatedAt": "2026-12-02T05:51:15.405Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": []
@@ -160,23 +160,6 @@
    "baseline": false
   },
   {
-   "company": "Carta",
-   "boardKey": "greenhouse:carta",
-   "careersUrl": "https://job-boards.greenhouse.io/carta",
-   "title": "Finance and Equity Analyst - Rotational Program",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "New grad",
-   "field": "Business/Finance/Ops",
-   "term": null,
-   "url": "https://job-boards.greenhouse.io/carta/jobs/7807641003",
-   "posted": "2026-07-16",
-   "firstSeen": "2026-07-16",
-   "baseline": false
-  },
-  {
    "company": "Cerebras",
    "boardKey": "ashby:cerebras",
    "careersUrl": "https://jobs.ashbyhq.com/cerebras",
@@ -327,40 +310,6 @@
    "url": "https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1",
    "posted": "2026-11-04",
    "firstSeen": "2026-11-04",
-   "baseline": false
-  },
-  {
-   "company": "EQ Bank",
-   "boardKey": "lever:eqbank",
-   "careersUrl": "https://jobs.lever.co/eqbank",
-   "title": "Intern - Product Marketing Winter 2027",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Business/Finance/Ops",
-   "term": "Winter 2027",
-   "url": "https://jobs.lever.co/eqbank/d2a1c83a-dc7a-4b4f-a159-98b21e6e0616",
-   "posted": "2026-10-02",
-   "firstSeen": "2026-10-02",
-   "baseline": false
-  },
-  {
-   "company": "EQ Bank",
-   "boardKey": "lever:eqbank",
-   "careersUrl": "https://jobs.lever.co/eqbank",
-   "title": "Intern - Public Relations (External Comms) Winter 2027",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Business/Finance/Ops",
-   "term": "Winter 2027",
-   "url": "https://jobs.lever.co/eqbank/4c22ff71-0543-4e3d-9cf9-79afc1d4e5a5",
-   "posted": "2026-10-05",
-   "firstSeen": "2026-10-05",
    "baseline": false
   },
   {
@@ -554,7 +503,7 @@
    "company": "Kabam",
    "boardKey": "lever:kabam",
    "careersUrl": "https://jobs.lever.co/kabam",
-   "title": "Community Marketing Co-op",
+   "title": "Community & Growth Marketing Co-Op",
    "location": "Vancouver, BC",
    "city": "Vancouver",
    "province": "BC",
@@ -698,9 +647,9 @@
    "type": "Junior",
    "field": "Business/Finance/Ops",
    "term": null,
-   "url": "https://www.konrad.com/careers/job/8109166003?gh_jid=8109166003",
-   "posted": "2026-10-30",
-   "firstSeen": "2026-10-30",
+   "url": "https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003",
+   "posted": "2026-12-01",
+   "firstSeen": "2026-12-01",
    "baseline": false
   },
   {
@@ -1506,23 +1455,6 @@
    "company": "Veeva",
    "boardKey": "lever:veeva",
    "careersUrl": "https://jobs.lever.co/veeva",
-   "title": "Associate Product Manager - Network MDM",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Junior",
-   "field": "Product/Design",
-   "term": null,
-   "url": "https://jobs.lever.co/veeva/f93df5c6-7b1f-4aa5-9f16-96a904302c3b",
-   "posted": "2026-05-27",
-   "firstSeen": "2026-05-27",
-   "baseline": false
-  },
-  {
-   "company": "Veeva",
-   "boardKey": "lever:veeva",
-   "careersUrl": "https://jobs.lever.co/veeva",
    "title": "Associate Quality Engineer",
    "location": "Toronto, ON",
    "city": "Toronto",
@@ -1534,23 +1466,6 @@
    "url": "https://jobs.lever.co/veeva/7c9942bc-eaa5-482b-abd5-d525364e6484",
    "posted": "2026-08-28",
    "firstSeen": "2026-08-28",
-   "baseline": false
-  },
-  {
-   "company": "Veeva",
-   "boardKey": "lever:veeva",
-   "careersUrl": "https://jobs.lever.co/veeva",
-   "title": "Associate Release Engineer",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Junior",
-   "field": "Software",
-   "term": null,
-   "url": "https://jobs.lever.co/veeva/f6e499fc-653c-4f62-aadf-5fd7396a50bd",
-   "posted": "2026-11-24",
-   "firstSeen": "2026-11-24",
    "baseline": false
   },
   {
