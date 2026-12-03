@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-02 00:51 EST** (America/Toronto) · **90 open roles** from 179 employers (67 co-op/intern, 8 new grad, 15 junior) · **2 new this week** · **2 in Ottawa–Gatineau**
+**Last checked: 2026-12-03 05:19 EST** (America/Toronto) · **88 open roles** from 179 employers (64 co-op/intern, 8 new grad, 16 junior) · **3 new this week** · **2 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -15,6 +15,7 @@ Roles first posted or first seen in the last 7 days.
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
+| [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 **New** | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-11-26 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000163923040) |
 
 ## Ottawa–Gatineau
@@ -30,17 +31,17 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [19](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
-| Data/AI | [17](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
+| Software | [17](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
+| Data/AI | [16](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [6](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [5](#co-op-intern-product-design) | 0 | [2](#junior-product-design) |
-| Business/Finance/Ops | [14](#co-op-intern-business-finance-ops) | [3](#new-grad-business-finance-ops) | [1](#junior-business-finance-ops) |
+| Business/Finance/Ops | [14](#co-op-intern-business-finance-ops) | [3](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
 | Other | [6](#co-op-intern-other) | [1](#new-grad-other) | [2](#junior-other) |
 
 ### Co-op/Intern
 
 <a id="co-op-intern-software"></a>
-#### Co-op/Intern – Software (19)
+#### Co-op/Intern – Software (17)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -56,8 +57,6 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 | [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Software Developer Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-09-18 | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Développeur Logiciels \(Stagiaire\), Automatisation des tests \(l'été 2027\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767536002?gh_jid=8767536002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Développeur Logiciels \(Stagiaire\), Backend \(l'été 2027 - Montreal\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Backend \(Summer 2027 - Montreal\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Backend \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Fullstack \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Test Automation \(Summer 2027\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002) |
@@ -65,7 +64,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Databricks](https://job-boards.greenhouse.io/databricks) | Software Engineering Intern \(2027\) | Vancouver, BC | Co-op/Intern | 2023-08-04 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 
 <a id="co-op-intern-data-ai"></a>
-#### Co-op/Intern – Data/AI (17)
+#### Co-op/Intern – Data/AI (16)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -80,7 +79,6 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Machine Learning \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | Machine Learning Intern | Montreal, QC | Co-op/Intern | 2026-08-07 | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | AI/ML Engineer Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-07-14 | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) |
-| [Later](https://job-boards.greenhouse.io/later) | AI Automation Co-op \(Spring 2027\) | Vancouver, BC | Co-op/Intern (Spring 2027) | 2026-06-23 | [Apply](https://job-boards.greenhouse.io/later/jobs/8604889002) |
 | [Block](https://job-boards.greenhouse.io/block) | Applied Research Intern, Proactive Intelligence &amp; Customer World Models \(PhD / Graduate Co-op\) | Toronto, ON | Co-op/Intern | 2026-06-09 | [Apply](https://job-boards.greenhouse.io/block) |
 | [Cohere](https://jobs.ashbyhq.com/cohere) | Machine Learning Intern/Co-op \(Winter 2027\) | Canada | Co-op/Intern (Winter 2027) | 2026-05-13 | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) |
 | [Cohere](https://jobs.ashbyhq.com/cohere) | Research Internship \(Winter 2027\) | Toronto, ON · Montreal, QC | Co-op/Intern (Winter 2027) | 2026-05-01 | [Apply](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) |
@@ -115,7 +113,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kabam](https://jobs.lever.co/kabam) | Accounting Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4) |
+| [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 **New** | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Kabam](https://jobs.lever.co/kabam) | People Operations and Payroll Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-17 | [Apply](https://jobs.lever.co/kabam/83e8f972-f58a-4b88-bc9e-7a818b4f9a5b) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Facilities Management Co-op Student \(8 - 12 Months\) | Ontario | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161349759) |
 | [Kabam](https://jobs.lever.co/kabam) | Community &amp; Growth Marketing Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
@@ -159,8 +157,8 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada - University Graduates \(AH-P\) \(P\) | Toronto, ON | New grad | 2026-09-17 | [Apply](https://www.hubspot.com/careers/jobs/8209830?gh_jid=8209830) |
-| [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada &amp; University Graduates \(AH-P\) \(P\) | Ontario | New grad | 2026-09-16 | [Apply](https://www.hubspot.com/careers/jobs/8174449?gh_jid=8174449) |
+| [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada - University Graduates \(AH-P\) \(P\) | Toronto, ON | New grad | 2026-09-17 | [Apply](https://careers.hubspot.com/en/jobs/8209830?gh_jid=8209830) |
+| [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada &amp; University Graduates \(AH-P\) \(P\) | Ontario | New grad | 2026-09-16 | [Apply](https://careers.hubspot.com/en/jobs/8174449?gh_jid=8174449) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant \(Spring 2027 Graduate Program\) | Toronto, ON | New grad (Spring 2027) | 2026-08-06 | [Apply](https://www.konrad.com/careers/job/7832032003?gh_jid=7832032003) |
 
 <a id="new-grad-other"></a>
@@ -203,11 +201,12 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
 
 <a id="junior-business-finance-ops"></a>
-#### Junior – Business/Finance/Ops (1)
+#### Junior – Business/Finance/Ops (2)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
+| [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Risk &amp; Credit Analyst | Toronto, ON | Junior | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4485726009) |
 
 <a id="junior-other"></a>
 #### Junior – Other (2)
@@ -219,7 +218,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 ## By city
 
-[Toronto (50)](lists/city-toronto.md) · [Vancouver (12)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (52)](lists/city-toronto.md) · [Vancouver (10)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 

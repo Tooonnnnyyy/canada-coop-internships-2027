@@ -4,7 +4,7 @@ Co-op/Intern roles in Canada, field: Software.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-19 roles. [Back to the main list](../README.md)
+17 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -20,8 +20,6 @@ Co-op/Intern roles in Canada, field: Software.
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 | [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Software Developer Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-09-18 | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Développeur Logiciels \(Stagiaire\), Automatisation des tests \(l'été 2027\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767536002?gh_jid=8767536002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Développeur Logiciels \(Stagiaire\), Backend \(l'été 2027 - Montreal\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Backend \(Summer 2027 - Montreal\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Backend \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Fullstack \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Test Automation \(Summer 2027\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002) |
