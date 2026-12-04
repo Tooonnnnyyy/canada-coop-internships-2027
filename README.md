@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-04 02:58 EST** (America/Toronto) · **86 open roles** from 178 employers (62 co-op/intern, 8 new grad, 16 junior) · **2 new this week** · **2 in Ottawa–Gatineau**
+**Last checked: 2026-12-04 12:03 EST** (America/Toronto) · **84 open roles** from 178 employers (60 co-op/intern, 8 new grad, 16 junior) · **2 new this week** · **1 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -23,30 +23,28 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Information Security Analyst Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-11-10 | [Apply](https://jobs.lever.co/magnetforensics/21c3d181-2751-4255-8084-f82cdc799483) |
 | [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Software Developer Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-09-18 | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) |
 
 ## By type and field
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [15](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
+| Software | [14](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
 | Data/AI | [16](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [6](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [5](#co-op-intern-product-design) | 0 | [2](#junior-product-design) |
-| Business/Finance/Ops | [14](#co-op-intern-business-finance-ops) | [3](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
+| Business/Finance/Ops | [13](#co-op-intern-business-finance-ops) | [3](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
 | Other | [6](#co-op-intern-other) | [1](#new-grad-other) | [2](#junior-other) |
 
 ### Co-op/Intern
 
 <a id="co-op-intern-software"></a>
-#### Co-op/Intern – Software (15)
+#### Co-op/Intern – Software (14)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
-| [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Information Security Analyst Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-11-10 | [Apply](https://jobs.lever.co/magnetforensics/21c3d181-2751-4255-8084-f82cdc799483) |
 | [Telus Digital](https://jobs.ashbyhq.com/telus-digital) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-10-23 | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Software Engineer, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Factory Automation Engineering Intern - New Grad Opportunity | Burlington, ON | Co-op/Intern | 2026-10-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000152918940) |
@@ -106,7 +104,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Lyft](https://job-boards.greenhouse.io/lyft) | UX Research Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
 
 <a id="co-op-intern-business-finance-ops"></a>
-#### Co-op/Intern – Business/Finance/Ops (14)
+#### Co-op/Intern – Business/Finance/Ops (13)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -117,7 +115,6 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Kabam](https://jobs.lever.co/kabam) | Product Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075) |
 | [Kabam](https://jobs.lever.co/kabam) | Project Coordinator Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-10 | [Apply](https://jobs.lever.co/kabam/d8ae6abe-4199-4e29-b732-980409820c19) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern, Stress Testing, Risk Management | Toronto, ON | Co-op/Intern | 2026-11-09 | [Apply](https://jobs.lever.co/eqbank/1411252b-9a78-428f-917e-05ba38fa2c26) |
-| [Kabam](https://jobs.lever.co/kabam) | Game Project Coordinator Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-03 | [Apply](https://jobs.lever.co/kabam/df6fabf1-7bcf-4b1a-9103-530a0e855864) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Sales Operations &amp; Strategy Associate Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-21 | [Apply](https://jobs.lever.co/eqbank/5d1f6afc-24f2-4591-8986-acc67037cae7) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993736003) |
@@ -215,7 +212,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 ## By city
 
-[Toronto (50)](lists/city-toronto.md) · [Vancouver (10)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (50)](lists/city-toronto.md) · [Vancouver (9)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 

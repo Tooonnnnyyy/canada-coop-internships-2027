@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-04T07:58:38.866Z",
+  "updatedAt": "2026-12-04T17:03:21.197Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -505,23 +505,6 @@
    "company": "Kabam",
    "boardKey": "lever:kabam",
    "careersUrl": "https://jobs.lever.co/kabam",
-   "title": "Game Project Coordinator Co-Op",
-   "location": "Vancouver, BC",
-   "city": "Vancouver",
-   "province": "BC",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Business/Finance/Ops",
-   "term": null,
-   "url": "https://jobs.lever.co/kabam/df6fabf1-7bcf-4b1a-9103-530a0e855864",
-   "posted": "2026-11-03",
-   "firstSeen": "2026-11-03",
-   "baseline": false
-  },
-  {
-   "company": "Kabam",
-   "boardKey": "lever:kabam",
-   "careersUrl": "https://jobs.lever.co/kabam",
    "title": "Operations Product Manager Co-Op",
    "location": "Vancouver, BC",
    "city": "Vancouver",
@@ -941,23 +924,6 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002",
    "posted": "2026-09-11",
    "firstSeen": "2026-09-11",
-   "baseline": false
-  },
-  {
-   "company": "Magnet Forensics",
-   "boardKey": "lever:magnetforensics",
-   "careersUrl": "https://jobs.lever.co/magnetforensics",
-   "title": "Information Security Analyst Co-op (Winter 2027)",
-   "location": "Waterloo, ON · Ottawa, ON",
-   "city": "Waterloo",
-   "province": "ON",
-   "ottawa": true,
-   "type": "Co-op/Intern",
-   "field": "Software",
-   "term": "Winter 2027",
-   "url": "https://jobs.lever.co/magnetforensics/21c3d181-2751-4255-8084-f82cdc799483",
-   "posted": "2026-11-10",
-   "firstSeen": "2026-11-10",
    "baseline": false
   },
   {

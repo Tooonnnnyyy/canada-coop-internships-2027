@@ -4,7 +4,7 @@ All roles in Vancouver.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-10 roles. [Back to the main list](../README.md)
+9 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,6 @@ All roles in Vancouver.
 | [Kabam](https://jobs.lever.co/kabam) | Community &amp; Growth Marketing Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
 | [Kabam](https://jobs.lever.co/kabam) | Product Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075) |
 | [Kabam](https://jobs.lever.co/kabam) | Project Coordinator Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-10 | [Apply](https://jobs.lever.co/kabam/d8ae6abe-4199-4e29-b732-980409820c19) |
-| [Kabam](https://jobs.lever.co/kabam) | Game Project Coordinator Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-03 | [Apply](https://jobs.lever.co/kabam/df6fabf1-7bcf-4b1a-9103-530a0e855864) |
 | [Kabam](https://jobs.lever.co/kabam) | Operations Product Manager Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-03 | [Apply](https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9) |
 | [Telus Digital](https://jobs.ashbyhq.com/telus-digital) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-10-23 | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
 | [Brex](https://job-boards.greenhouse.io/brex) | Brex Rotational Program | Vancouver, BC | New grad | 2026-10-02 | [Apply](https://www.brex.com/careers/8864170002?gh_jid=8864170002) |
