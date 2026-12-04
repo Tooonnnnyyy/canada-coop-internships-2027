@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-03 05:19 EST** (America/Toronto) · **88 open roles** from 179 employers (64 co-op/intern, 8 new grad, 16 junior) · **3 new this week** · **2 in Ottawa–Gatineau**
+**Last checked: 2026-12-04 02:58 EST** (America/Toronto) · **86 open roles** from 178 employers (62 co-op/intern, 8 new grad, 16 junior) · **2 new this week** · **2 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -16,7 +16,6 @@ Roles first posted or first seen in the last 7 days.
 | --- | --- | --- | --- | --- | --- |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 **New** | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-11-26 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000163923040) |
 
 ## Ottawa–Gatineau
 
@@ -31,7 +30,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [17](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
+| Software | [15](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
 | Data/AI | [16](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [6](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [5](#co-op-intern-product-design) | 0 | [2](#junior-product-design) |
@@ -41,16 +40,14 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 ### Co-op/Intern
 
 <a id="co-op-intern-software"></a>
-#### Co-op/Intern – Software (17)
+#### Co-op/Intern – Software (15)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
 | [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Information Security Analyst Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-11-10 | [Apply](https://jobs.lever.co/magnetforensics/21c3d181-2751-4255-8084-f82cdc799483) |
-| [Nasdaq](https://job-boards.greenhouse.io/nasdaq) | Co-op 2026 - Back End Software Developer Intern | Toronto, ON | Co-op/Intern | 2026-10-27 | [Apply](https://job-boards.greenhouse.io/nasdaq/jobs/4453620009) |
 | [Telus Digital](https://jobs.ashbyhq.com/telus-digital) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-10-23 | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Software Engineering Intern \(January 2027\) | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-16 | [Apply](https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Software Engineer, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Factory Automation Engineering Intern - New Grad Opportunity | Burlington, ON | Co-op/Intern | 2026-10-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000152918940) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
@@ -133,7 +130,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-11-26 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000163923040) |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/SGS/744000163923040) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Co-op Student | Burnaby, BC | Co-op/Intern | 2026-11-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000161910678) |
 | [Kabam](https://jobs.lever.co/kabam) | Animateur Co-op | Montreal, QC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/56dfa7e6-147f-4df4-b56a-f2e3fe7f6780) |
@@ -218,7 +215,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 ## By city
 
-[Toronto (52)](lists/city-toronto.md) · [Vancouver (10)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (50)](lists/city-toronto.md) · [Vancouver (10)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 

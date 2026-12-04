@@ -1,9 +1,11 @@
 {
  "meta": {
-  "updatedAt": "2026-12-03T10:19:03.891Z",
+  "updatedAt": "2026-12-04T07:58:38.866Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
-  "boardsFailed": []
+  "boardsFailed": [
+   "greenhouse:apolloio"
+  ]
  },
  "roles": [
   {
@@ -585,23 +587,6 @@
    "baseline": false
   },
   {
-   "company": "Kepler Communications",
-   "boardKey": "lever:kepler",
-   "careersUrl": "https://jobs.lever.co/kepler",
-   "title": "Software Engineering Intern (January 2027)",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Software",
-   "term": "Winter 2027",
-   "url": "https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c",
-   "posted": "2026-10-16",
-   "firstSeen": "2026-10-16",
-   "baseline": false
-  },
-  {
    "company": "Koho",
    "boardKey": "ashby:koho",
    "careersUrl": "https://jobs.ashbyhq.com/koho",
@@ -990,23 +975,6 @@
    "url": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
    "posted": "2026-09-18",
    "firstSeen": "2026-09-18",
-   "baseline": false
-  },
-  {
-   "company": "Nasdaq",
-   "boardKey": "greenhouse:nasdaq",
-   "careersUrl": "https://job-boards.greenhouse.io/nasdaq",
-   "title": "Co-op 2026 - Back End Software Developer Intern",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Software",
-   "term": null,
-   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4453620009",
-   "posted": "2026-10-27",
-   "firstSeen": "2026-10-27",
    "baseline": false
   },
   {
