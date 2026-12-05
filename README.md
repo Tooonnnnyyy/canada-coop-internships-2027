@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-04 21:28 EST** (America/Toronto) · **83 open roles** from 178 employers (58 co-op/intern, 8 new grad, 17 junior) · **3 new this week** · **1 in Ottawa–Gatineau**
+**Last checked: 2026-12-05 08:25 EST** (America/Toronto) · **83 open roles** from 178 employers (58 co-op/intern, 8 new grad, 17 junior) · **3 new this week** · **1 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
