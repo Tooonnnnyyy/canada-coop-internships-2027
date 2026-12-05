@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-04T17:03:21.197Z",
+  "updatedAt": "2026-12-05T02:28:33.208Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -8,6 +8,23 @@
   ]
  },
  "roles": [
+  {
+   "company": "Affirm",
+   "boardKey": "greenhouse:affirm",
+   "careersUrl": "https://job-boards.greenhouse.io/affirm",
+   "title": "Software Engineer I, Backend",
+   "location": "Remote (Canada)",
+   "city": "Remote (Canada)",
+   "province": null,
+   "ottawa": false,
+   "type": "Junior",
+   "field": "Software",
+   "term": null,
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003",
+   "posted": "2026-12-04",
+   "firstSeen": "2026-12-04",
+   "baseline": false
+  },
   {
    "company": "Affirm",
    "boardKey": "greenhouse:affirm",
@@ -312,23 +329,6 @@
    "url": "https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1",
    "posted": "2026-11-04",
    "firstSeen": "2026-11-04",
-   "baseline": false
-  },
-  {
-   "company": "EQ Bank",
-   "boardKey": "lever:eqbank",
-   "careersUrl": "https://jobs.lever.co/eqbank",
-   "title": "Intern - Sales Operations & Strategy Associate Winter 2027",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Business/Finance/Ops",
-   "term": "Winter 2027",
-   "url": "https://jobs.lever.co/eqbank/5d1f6afc-24f2-4591-8986-acc67037cae7",
-   "posted": "2026-09-21",
-   "firstSeen": "2026-09-21",
    "baseline": false
   },
   {
@@ -1077,23 +1077,6 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990043003",
    "posted": "2026-09-09",
    "firstSeen": "2026-09-09",
-   "baseline": false
-  },
-  {
-   "company": "Rocket Lab",
-   "boardKey": "greenhouse:rocketlab",
-   "careersUrl": "https://job-boards.greenhouse.io/rocketlab",
-   "title": "Mechanical Engineering Intern Summer 2027",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Hardware/Electrical",
-   "term": "Summer 2027",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7991769003",
-   "posted": "2026-09-11",
-   "firstSeen": "2026-09-11",
    "baseline": false
   },
   {
