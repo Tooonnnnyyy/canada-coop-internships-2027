@@ -4,12 +4,12 @@ All roles in Toronto.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-48 roles. [Back to the main list](../README.md)
+46 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
-| [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 **New** | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
+| [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
@@ -31,7 +31,6 @@ All roles in Toronto.
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Content Design Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
 | [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada - University Graduates \(AH-P\) \(P\) | Toronto, ON | New grad | 2026-09-17 | [Apply](https://careers.hubspot.com/en/jobs/8209830?gh_jid=8209830) |
-| [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993736003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Early Career — Immediate Start | Toronto, ON | New grad | 2026-09-17 | [Apply](https://stripe.com/jobs/search?gh_jid=8212517) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Credit Risk, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-15 | [Apply](https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3) |
@@ -52,7 +51,6 @@ All roles in Toronto.
 | [Block](https://job-boards.greenhouse.io/block) | Applied Research Intern, Proactive Intelligence &amp; Customer World Models \(PhD / Graduate Co-op\) | Toronto, ON | Co-op/Intern | 2026-06-09 | [Apply](https://job-boards.greenhouse.io/block) |
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | DevOps Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) |
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | Software Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac) |
-| [Cohere](https://jobs.ashbyhq.com/cohere) | Research Internship \(Winter 2027\) | Toronto, ON · Montreal, QC | Co-op/Intern (Winter 2027) | 2026-05-01 | [Apply](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) |
 | [Waabi](https://jobs.lever.co/waabi) | 2027 Intern, PhD Research Scientist | Toronto, ON | Co-op/Intern | 2025-12-18 | [Apply](https://jobs.lever.co/waabi/62700386-b9db-4c78-aec3-5ef59cbe841e) |
 | [Waabi](https://jobs.lever.co/waabi) | Research Internship/Co-op | Toronto, ON | Co-op/Intern | 2025-12-18 | [Apply](https://jobs.lever.co/waabi/0fd4e30b-9bd1-4b53-9043-6088457363cb) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Software Developer \(Entry Level\) | Toronto, ON | Junior | 2024-02-15 | [Apply](https://www.konrad.com/careers/job/5893240003?gh_jid=5893240003) |

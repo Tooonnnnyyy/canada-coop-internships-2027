@@ -4,10 +4,11 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-83 roles. [Back to the main list](../README.md)
+76 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend | Remote \(Canada\) | Junior | 2026-12-04 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | Junior | 2026-11-21 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
@@ -21,8 +22,6 @@ Every role currently on the list, A to Z by company.
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | DevOps Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) |
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | Software Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac) |
 | [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Payment Administrator \(Full-Time\) | Mississauga, ON | Junior | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6241879004) |
-| [Cohere](https://jobs.ashbyhq.com/cohere) | Machine Learning Intern/Co-op \(Winter 2027\) | Canada | Co-op/Intern (Winter 2027) | 2026-05-13 | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) |
-| [Cohere](https://jobs.ashbyhq.com/cohere) | Research Internship \(Winter 2027\) | Toronto, ON · Montreal, QC | Co-op/Intern (Winter 2027) | 2026-05-01 | [Apply](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | Software Engineering Intern \(2027\) | Vancouver, BC | Co-op/Intern | 2023-08-04 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | Machine Learning Intern | Montreal, QC | Co-op/Intern | 2026-08-07 | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern, Stress Testing, Risk Management | Toronto, ON | Co-op/Intern | 2026-11-09 | [Apply](https://jobs.lever.co/eqbank/1411252b-9a78-428f-917e-05ba38fa2c26) |
@@ -34,13 +33,8 @@ Every role currently on the list, A to Z by company.
 | [Georgian](https://jobs.ashbyhq.com/georgian) | AI/ML Engineer Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-07-14 | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) |
 | [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada - University Graduates \(AH-P\) \(P\) | Toronto, ON | New grad | 2026-09-17 | [Apply](https://careers.hubspot.com/en/jobs/8209830?gh_jid=8209830) |
 | [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada &amp; University Graduates \(AH-P\) \(P\) | Ontario | New grad | 2026-09-16 | [Apply](https://careers.hubspot.com/en/jobs/8174449?gh_jid=8174449) |
-| [Kabam](https://jobs.lever.co/kabam) | People Operations and Payroll Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-17 | [Apply](https://jobs.lever.co/kabam/83e8f972-f58a-4b88-bc9e-7a818b4f9a5b) |
-| [Kabam](https://jobs.lever.co/kabam) | Animateur Co-op | Montreal, QC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/56dfa7e6-147f-4df4-b56a-f2e3fe7f6780) |
-| [Kabam](https://jobs.lever.co/kabam) | Animation Co-Op | Montreal, QC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/50c031da-ca51-4914-8e7a-7aed72552d32) |
 | [Kabam](https://jobs.lever.co/kabam) | Community &amp; Growth Marketing Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
 | [Kabam](https://jobs.lever.co/kabam) | Product Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075) |
-| [Kabam](https://jobs.lever.co/kabam) | Project Coordinator Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-10 | [Apply](https://jobs.lever.co/kabam/d8ae6abe-4199-4e29-b732-980409820c19) |
-| [Kabam](https://jobs.lever.co/kabam) | Operations Product Manager Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-03 | [Apply](https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9) |
 | [Koho](https://jobs.ashbyhq.com/koho) | Junior Designer | Canada | Junior | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/koho/c92880e5-aad9-4fe1-8eb8-ba2785061246) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
@@ -69,14 +63,13 @@ Every role currently on the list, A to Z by company.
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Risk &amp; Credit Analyst | Toronto, ON | Junior | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4485726009) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
-| [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993736003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Electrical Engineering Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-09 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/SGS/744000163923040) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Co-op Student | Burnaby, BC | Co-op/Intern | 2026-11-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000161910678) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Junior Metallurgist - Mineral Processing | Burnaby, BC | Junior | 2026-09-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000149954988) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Extractive Metallurgy - 8, 12-or 16-month Coop positions | Ontario | Co-op/Intern | 2026-09-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000149952269) |
-| [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 **New** | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
+| [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Product Design Intern | Toronto, ON | Co-op/Intern | 2026-11-05 | [Apply](https://stripe.com/jobs/search?gh_jid=8332683) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Master's Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | PhD Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
