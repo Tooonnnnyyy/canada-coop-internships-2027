@@ -4,10 +4,13 @@ All roles in Toronto.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-46 roles. [Back to the main list](../README.md)
+49 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Finance &amp; Accounting Intern \(May 2027\) \(8 - 16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/4c65f74a-cd70-426d-80f9-7e82b7fe05df) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
@@ -22,8 +25,8 @@ All roles in Toronto.
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Software Engineer, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | FPGA Digital Design Engineering Intern \(May 2027\) \(4 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
-| [Pinterest](https://job-boards.greenhouse.io/pinterest) | Machine Learning Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138080) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Data Analyst, Intern | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://stripe.com/jobs/search?gh_jid=8194287) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | PhD Data Scientist, Intern | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://stripe.com/jobs/search?gh_jid=8194285) |

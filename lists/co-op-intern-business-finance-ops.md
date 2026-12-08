@@ -4,10 +4,11 @@ Co-op/Intern roles in Canada, field: Business/Finance/Ops.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-9 roles. [Back to the main list](../README.md)
+10 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Finance &amp; Accounting Intern \(May 2027\) \(8 - 16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/4c65f74a-cd70-426d-80f9-7e82b7fe05df) |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Facilities Management Co-op Student \(8 - 12 Months\) | Ontario | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161349759) |
 | [Kabam](https://jobs.lever.co/kabam) | Community &amp; Growth Marketing Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
