@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-08T20:30:03.530Z",
+  "updatedAt": "2026-12-09T11:32:11.201Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -23,23 +23,6 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003",
    "posted": "2026-12-04",
    "firstSeen": "2026-12-04",
-   "baseline": false
-  },
-  {
-   "company": "Affirm",
-   "boardKey": "greenhouse:affirm",
-   "careersUrl": "https://job-boards.greenhouse.io/affirm",
-   "title": "Software Engineer I, Backend (Continuous Delivery)",
-   "location": "Remote (Canada)",
-   "city": "Remote (Canada)",
-   "province": null,
-   "ottawa": false,
-   "type": "Junior",
-   "field": "Software",
-   "term": null,
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8181185003",
-   "posted": "2026-11-12",
-   "firstSeen": "2026-11-12",
    "baseline": false
   },
   {

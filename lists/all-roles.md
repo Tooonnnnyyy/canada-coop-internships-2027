@@ -4,7 +4,7 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-79 roles. [Back to the main list](../README.md)
+78 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -12,7 +12,6 @@ Every role currently on the list, A to Z by company.
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend | Remote \(Canada\) | Junior | 2026-12-04 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | Junior | 2026-11-21 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Continuous Delivery\) | Remote \(Canada\) | Junior | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8181185003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Search\) | Remote \(Canada\) | Junior | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
 | [Block](https://job-boards.greenhouse.io/block) | Applied Research Intern, Proactive Intelligence &amp; Customer World Models \(PhD / Graduate Co-op\) | Toronto, ON | Co-op/Intern | 2026-06-09 | [Apply](https://job-boards.greenhouse.io/block) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
@@ -40,7 +39,7 @@ Every role currently on the list, A to Z by company.
 | [Kepler Communications](https://jobs.lever.co/kepler) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | FPGA Digital Design Engineering Intern \(May 2027\) \(4 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c) |
 | [Koho](https://jobs.ashbyhq.com/koho) | Junior Designer | Canada | Junior | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/koho/c92880e5-aad9-4fe1-8eb8-ba2785061246) |
-| [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 **New** | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
+| [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Mobile Developer \(Entry Level\) | Toronto, ON | Junior | 2026-08-25 | [Apply](https://www.konrad.com/careers/job/7976082003?gh_jid=7976082003) |
