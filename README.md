@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-09 06:32 EST** (America/Toronto) · **78 open roles** from 178 employers (53 co-op/intern, 8 new grad, 17 junior) · **5 new this week** · **1 in Ottawa–Gatineau**
+**Last checked: 2026-12-09 22:11 EST** (America/Toronto) · **72 open roles** from 178 employers (49 co-op/intern, 6 new grad, 17 junior) · **5 new this week** · **1 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -14,7 +14,7 @@ Roles first posted or first seen in the last 7 days.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Finance &amp; Accounting Intern \(May 2027\) \(8 - 16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/4c65f74a-cd70-426d-80f9-7e82b7fe05df) |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician, Sample Preparation - Mineral Processing \(Entry Level position\) | Burnaby, BC | Junior | 2026-12-09 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
@@ -32,17 +32,17 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [16](#co-op-intern-software) | [4](#new-grad-software) | [10](#junior-software) |
+| Software | [14](#co-op-intern-software) | [4](#new-grad-software) | [10](#junior-software) |
 | Data/AI | [13](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [6](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [4](#co-op-intern-product-design) | 0 | [2](#junior-product-design) |
-| Business/Finance/Ops | [10](#co-op-intern-business-finance-ops) | [3](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
+| Business/Finance/Ops | [8](#co-op-intern-business-finance-ops) | [1](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
 | Other | [4](#co-op-intern-other) | [1](#new-grad-other) | [2](#junior-other) |
 
 ### Co-op/Intern
 
 <a id="co-op-intern-software"></a>
-#### Co-op/Intern – Software (16)
+#### Co-op/Intern – Software (14)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -56,10 +56,8 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 | [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Software Developer Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-09-18 | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Développeur Logiciels \(Stagiaire\), Automatisation des tests \(l'été 2027\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767536002?gh_jid=8767536002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Backend \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Fullstack \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Test Automation \(Summer 2027\) | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Intern \(Summer\) | Toronto, ON | Co-op/Intern | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | Software Engineering Intern \(2027\) | Vancouver, BC | Co-op/Intern | 2023-08-04 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 
@@ -105,16 +103,14 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Lyft](https://job-boards.greenhouse.io/lyft) | UX Research Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
 
 <a id="co-op-intern-business-finance-ops"></a>
-#### Co-op/Intern – Business/Finance/Ops (10)
+#### Co-op/Intern – Business/Finance/Ops (8)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Finance &amp; Accounting Intern \(May 2027\) \(8 - 16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/4c65f74a-cd70-426d-80f9-7e82b7fe05df) |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Facilities Management Co-op Student \(8 - 12 Months\) | Ontario | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161349759) |
 | [Kabam](https://jobs.lever.co/kabam) | Community &amp; Growth Marketing Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
 | [Kabam](https://jobs.lever.co/kabam) | Product Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern, Stress Testing, Risk Management | Toronto, ON | Co-op/Intern | 2026-11-09 | [Apply](https://jobs.lever.co/eqbank/1411252b-9a78-428f-917e-05ba38fa2c26) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Credit Risk, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-15 | [Apply](https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3) |
@@ -143,12 +139,10 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Cerebras](https://jobs.ashbyhq.com/cerebras) | Software Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac) |
 
 <a id="new-grad-business-finance-ops"></a>
-#### New grad – Business/Finance/Ops (3)
+#### New grad – Business/Finance/Ops (1)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada - University Graduates \(AH-P\) \(P\) | Toronto, ON | New grad | 2026-09-17 | [Apply](https://careers.hubspot.com/en/jobs/8209830?gh_jid=8209830) |
-| [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) | BDR - Canada &amp; University Graduates \(AH-P\) \(P\) | Ontario | New grad | 2026-09-16 | [Apply](https://careers.hubspot.com/en/jobs/8174449?gh_jid=8174449) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant \(Spring 2027 Graduate Program\) | Toronto, ON | New grad (Spring 2027) | 2026-08-06 | [Apply](https://www.konrad.com/careers/job/7832032003?gh_jid=7832032003) |
 
 <a id="new-grad-other"></a>
@@ -204,12 +198,12 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician, Sample Preparation - Mineral Processing \(Entry Level position\) | Burnaby, BC | Junior | 2026-12-09 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) |
 | [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Payment Administrator \(Full-Time\) | Mississauga, ON | Junior | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6241879004) |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Junior Metallurgist - Mineral Processing | Burnaby, BC | Junior | 2026-09-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000149954988) |
 
 ## By city
 
-[Toronto (49)](lists/city-toronto.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (46)](lists/city-toronto.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 

@@ -8,7 +8,7 @@ Junior roles in Canada, field: Other.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician, Sample Preparation - Mineral Processing \(Entry Level position\) | Burnaby, BC | Junior | 2026-12-09 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) |
 | [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Payment Administrator \(Full-Time\) | Mississauga, ON | Junior | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6241879004) |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Junior Metallurgist - Mineral Processing | Burnaby, BC | Junior | 2026-09-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000149954988) |
 
 [Back to the main list](../README.md)
