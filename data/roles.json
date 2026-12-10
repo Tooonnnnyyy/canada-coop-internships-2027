@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-10T03:11:19.297Z",
+  "updatedAt": "2026-12-10T19:46:18.810Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -74,23 +74,6 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
    "posted": "2026-11-20",
    "firstSeen": "2026-11-20",
-   "baseline": false
-  },
-  {
-   "company": "Affirm",
-   "boardKey": "greenhouse:affirm",
-   "careersUrl": "https://job-boards.greenhouse.io/affirm",
-   "title": "Software Engineer I, Fullstack (Search)",
-   "location": "Remote (Canada)",
-   "city": "Remote (Canada)",
-   "province": null,
-   "ottawa": false,
-   "type": "Junior",
-   "field": "Software",
-   "term": null,
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
-   "posted": "2026-10-15",
-   "firstSeen": "2026-10-15",
    "baseline": false
   },
   {
@@ -397,23 +380,6 @@
    "url": "https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075",
    "posted": "2026-11-12",
    "firstSeen": "2026-11-12",
-   "baseline": false
-  },
-  {
-   "company": "Kepler Communications",
-   "boardKey": "lever:kepler",
-   "careersUrl": "https://jobs.lever.co/kepler",
-   "title": "FPGA Digital Design Engineering Intern (May 2027) (4 months)",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Hardware/Electrical",
-   "term": "Summer 2027",
-   "url": "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c",
-   "posted": "2026-10-02",
-   "firstSeen": "2026-10-02",
    "baseline": false
   },
   {

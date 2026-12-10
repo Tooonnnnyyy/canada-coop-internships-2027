@@ -4,7 +4,7 @@ All roles in Toronto.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-46 roles. [Back to the main list](../README.md)
+45 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,6 @@ All roles in Toronto.
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Software Engineer, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | FPGA Digital Design Engineering Intern \(May 2027\) \(4 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Data Analyst, Intern | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://stripe.com/jobs/search?gh_jid=8194287) |

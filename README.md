@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-09 22:11 EST** (America/Toronto) · **72 open roles** from 178 employers (49 co-op/intern, 6 new grad, 17 junior) · **5 new this week** · **1 in Ottawa–Gatineau**
+**Last checked: 2026-12-10 14:46 EST** (America/Toronto) · **70 open roles** from 178 employers (48 co-op/intern, 6 new grad, 16 junior) · **5 new this week** · **1 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -32,9 +32,9 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [14](#co-op-intern-software) | [4](#new-grad-software) | [10](#junior-software) |
+| Software | [14](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
 | Data/AI | [13](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
-| Hardware/Electrical | [6](#co-op-intern-hardware-electrical) | 0 | 0 |
+| Hardware/Electrical | [5](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [4](#co-op-intern-product-design) | 0 | [2](#junior-product-design) |
 | Business/Finance/Ops | [8](#co-op-intern-business-finance-ops) | [1](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
 | Other | [4](#co-op-intern-other) | [1](#new-grad-other) | [2](#junior-other) |
@@ -81,11 +81,10 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Waabi](https://jobs.lever.co/waabi) | Research Internship/Co-op | Toronto, ON | Co-op/Intern | 2025-12-18 | [Apply](https://jobs.lever.co/waabi/0fd4e30b-9bd1-4b53-9043-6088457363cb) |
 
 <a id="co-op-intern-hardware-electrical"></a>
-#### Co-op/Intern – Hardware/Electrical (6)
+#### Co-op/Intern – Hardware/Electrical (5)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kepler Communications](https://jobs.lever.co/kepler) | FPGA Digital Design Engineering Intern \(May 2027\) \(4 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Hardware Field Quality Engineer Intern \(Summer 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Stagiaire en ingénierie de la qualité terrain, matériel \(été 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Industrialization Engineer Intern \(Summer 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
@@ -155,7 +154,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 ### Junior
 
 <a id="junior-software"></a>
-#### Junior – Software (10)
+#### Junior – Software (9)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -164,7 +163,6 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | Junior | 2026-11-21 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | Junior | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Fullstack \(Search\) | Remote \(Canada\) | Junior | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Quality Engineer | Toronto, ON | Junior | 2026-08-28 | [Apply](https://jobs.lever.co/veeva/7c9942bc-eaa5-482b-abd5-d525364e6484) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Mobile Developer \(Entry Level\) | Toronto, ON | Junior | 2026-08-25 | [Apply](https://www.konrad.com/careers/job/7976082003?gh_jid=7976082003) |
@@ -203,7 +201,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 ## By city
 
-[Toronto (46)](lists/city-toronto.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (45)](lists/city-toronto.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 
