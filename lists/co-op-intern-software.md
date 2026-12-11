@@ -8,8 +8,8 @@ Co-op/Intern roles in Canada, field: Software.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Asana](https://job-boards.greenhouse.io/asana) | Software Engineer Intern | Vancouver, BC | Co-op/Intern | 2026-12-10 **New** | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
 | [Telus Digital](https://jobs.ashbyhq.com/telus-digital) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-10-23 | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
