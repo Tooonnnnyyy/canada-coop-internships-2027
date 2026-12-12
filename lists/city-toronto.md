@@ -4,11 +4,10 @@ All roles in Toronto.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-43 roles. [Back to the main list](../README.md)
+40 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kepler Communications](https://jobs.lever.co/kepler) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
@@ -16,7 +15,6 @@ All roles in Toronto.
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Risk &amp; Credit Analyst | Toronto, ON | Junior | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4485726009) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Product Design Intern | Toronto, ON | Co-op/Intern | 2026-11-05 | [Apply](https://stripe.com/jobs/search?gh_jid=8332683) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Product Management, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-11-04 | [Apply](https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Master's Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | PhD Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
@@ -31,7 +29,6 @@ All roles in Toronto.
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Early Career — Immediate Start | Toronto, ON | New grad | 2026-09-17 | [Apply](https://stripe.com/jobs/search?gh_jid=8212517) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Credit Risk, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-15 | [Apply](https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Data Engineer Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Data Science Intern, Algorithms \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Backend \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) |

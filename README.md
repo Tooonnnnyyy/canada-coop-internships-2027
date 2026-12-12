@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-11 05:19 EST** (America/Toronto) · **67 open roles** from 178 employers (48 co-op/intern, 5 new grad, 14 junior) · **5 new this week** · **1 in Ottawa–Gatineau**
+**Last checked: 2026-12-12 00:54 EST** (America/Toronto) · **62 open roles** from 178 employers (43 co-op/intern, 5 new grad, 14 junior) · **3 new this week** · **1 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -16,9 +16,7 @@ Roles first posted or first seen in the last 7 days.
 | --- | --- | --- | --- | --- | --- |
 | [Asana](https://job-boards.greenhouse.io/asana) | Software Engineer Intern | Vancouver, BC | Co-op/Intern | 2026-12-10 **New** | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician, Sample Preparation - Mineral Processing \(Entry Level position\) | Burnaby, BC | Junior | 2026-12-09 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend | Remote \(Canada\) | Junior | 2026-12-04 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 
 ## Ottawa–Gatineau
 
@@ -32,22 +30,21 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [14](#co-op-intern-software) | [3](#new-grad-software) | [7](#junior-software) |
+| Software | [13](#co-op-intern-software) | [3](#new-grad-software) | [7](#junior-software) |
 | Data/AI | [13](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [5](#co-op-intern-hardware-electrical) | 0 | 0 |
-| Product/Design | [4](#co-op-intern-product-design) | 0 | [2](#junior-product-design) |
-| Business/Finance/Ops | [8](#co-op-intern-business-finance-ops) | [1](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
+| Product/Design | [3](#co-op-intern-product-design) | 0 | [2](#junior-product-design) |
+| Business/Finance/Ops | [5](#co-op-intern-business-finance-ops) | [1](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
 | Other | [4](#co-op-intern-other) | [1](#new-grad-other) | [2](#junior-other) |
 
 ### Co-op/Intern
 
 <a id="co-op-intern-software"></a>
-#### Co-op/Intern – Software (14)
+#### Co-op/Intern – Software (13)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Asana](https://job-boards.greenhouse.io/asana) | Software Engineer Intern | Vancouver, BC | Co-op/Intern | 2026-12-10 **New** | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-08 **New** | [Apply](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
 | [Telus Digital](https://jobs.ashbyhq.com/telus-digital) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-10-23 | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
@@ -92,27 +89,23 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Electrical Engineering Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-09 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
 
 <a id="co-op-intern-product-design"></a>
-#### Co-op/Intern – Product/Design (4)
+#### Co-op/Intern – Product/Design (3)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Product Design Intern | Toronto, ON | Co-op/Intern | 2026-11-05 | [Apply](https://stripe.com/jobs/search?gh_jid=8332683) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Product Management, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-11-04 | [Apply](https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Content Design Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | UX Research Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
 
 <a id="co-op-intern-business-finance-ops"></a>
-#### Co-op/Intern – Business/Finance/Ops (8)
+#### Co-op/Intern – Business/Finance/Ops (5)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Facilities Management Co-op Student \(8 - 12 Months\) | Ontario | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161349759) |
-| [Kabam](https://jobs.lever.co/kabam) | Community &amp; Growth Marketing Co-Op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57) |
-| [Kabam](https://jobs.lever.co/kabam) | Product Marketing Co-op | Vancouver, BC | Co-op/Intern | 2026-11-12 | [Apply](https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Credit Risk, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-09-15 | [Apply](https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3) |
 | [Waabi](https://jobs.lever.co/waabi) | Safety Methodologies Internship/Co-op 2027 | Toronto, ON | Co-op/Intern | 2026-09-10 | [Apply](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f) |
 
 <a id="co-op-intern-other"></a>
@@ -158,7 +151,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
-| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend | Remote \(Canada\) | Junior | 2026-12-04 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend | Remote \(Canada\) | Junior | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Quality Engineer | Toronto, ON | Junior | 2026-08-28 | [Apply](https://jobs.lever.co/veeva/7c9942bc-eaa5-482b-abd5-d525364e6484) |
@@ -198,7 +191,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 
 ## By city
 
-[Toronto (43)](lists/city-toronto.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (40)](lists/city-toronto.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 
