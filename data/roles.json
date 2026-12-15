@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-14T06:29:08.267Z",
+  "updatedAt": "2026-12-15T05:15:06.729Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -43,6 +43,40 @@
    "baseline": false
   },
   {
+   "company": "Amplitude",
+   "boardKey": "ashby:amplitude",
+   "careersUrl": "https://jobs.ashbyhq.com/amplitude",
+   "title": "Software Engineer I, Session Replay - Infrastructure",
+   "location": "Vancouver, BC",
+   "city": "Vancouver",
+   "province": "BC",
+   "ottawa": false,
+   "type": "Junior",
+   "field": "Software",
+   "term": null,
+   "url": "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f",
+   "posted": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "baseline": false
+  },
+  {
+   "company": "Amplitude",
+   "boardKey": "ashby:amplitude",
+   "careersUrl": "https://jobs.ashbyhq.com/amplitude",
+   "title": "Software Engineer I, Session Replay - Product Engineering",
+   "location": "Vancouver, BC",
+   "city": "Vancouver",
+   "province": "BC",
+   "ottawa": false,
+   "type": "Junior",
+   "field": "Software",
+   "term": null,
+   "url": "https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc",
+   "posted": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "baseline": false
+  },
+  {
    "company": "Asana",
    "boardKey": "greenhouse:asana",
    "careersUrl": "https://job-boards.greenhouse.io/asana",
@@ -74,23 +108,6 @@
    "url": "https://job-boards.greenhouse.io/block",
    "posted": "2026-06-09",
    "firstSeen": "2026-06-09",
-   "baseline": false
-  },
-  {
-   "company": "Bosch",
-   "boardKey": "smartrecruiters:BoschGroup",
-   "careersUrl": "https://careers.smartrecruiters.com/BoschGroup",
-   "title": "Facilities Management Co-op Student (8 - 12 Months)",
-   "location": "Ontario",
-   "city": "Ontario",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Business/Finance/Ops",
-   "term": null,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161349759",
-   "posted": "2026-11-12",
-   "firstSeen": "2026-11-12",
    "baseline": false
   },
   {
@@ -437,23 +454,6 @@
    "company": "Lyft",
    "boardKey": "greenhouse:lyft",
    "careersUrl": "https://job-boards.greenhouse.io/lyft",
-   "title": "Data Engineer Intern (Summer 2027)",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Data/AI",
-   "term": "Summer 2027",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
-   "posted": "2026-09-11",
-   "firstSeen": "2026-09-11",
-   "baseline": false
-  },
-  {
-   "company": "Lyft",
-   "boardKey": "greenhouse:lyft",
-   "careersUrl": "https://job-boards.greenhouse.io/lyft",
    "title": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
    "location": "Toronto, ON",
    "city": "Toronto",
@@ -737,23 +737,6 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8205829003",
    "posted": "2026-11-17",
    "firstSeen": "2026-11-17",
-   "baseline": false
-  },
-  {
-   "company": "SGS",
-   "boardKey": "smartrecruiters:SGS",
-   "careersUrl": "https://careers.smartrecruiters.com/SGS",
-   "title": "Laboratory Technician - Co-op Student",
-   "location": "Burnaby, BC",
-   "city": "Burnaby",
-   "province": "BC",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Other",
-   "term": null,
-   "url": "https://jobs.smartrecruiters.com/SGS/744000161910678",
-   "posted": "2026-11-16",
-   "firstSeen": "2026-11-16",
    "baseline": false
   },
   {

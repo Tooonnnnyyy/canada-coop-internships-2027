@@ -4,7 +4,7 @@ Co-op/Intern roles in Canada, field: Data/AI.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-13 roles. [Back to the main list](../README.md)
+12 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,6 @@ Co-op/Intern roles in Canada, field: Data/AI.
 | [Stripe](https://job-boards.greenhouse.io/stripe) | PhD Machine Learning Engineer, Intern | Toronto, ON | Co-op/Intern | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Data Analyst, Intern | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://stripe.com/jobs/search?gh_jid=8194287) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | PhD Data Scientist, Intern | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://stripe.com/jobs/search?gh_jid=8194285) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Data Engineer Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Data Science Intern, Algorithms \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Machine Learning \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | Machine Learning Intern | Montreal, QC | Co-op/Intern | 2026-08-07 | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
