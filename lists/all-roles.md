@@ -4,7 +4,7 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-61 roles. [Back to the main list](../README.md)
+60 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,6 @@ Every role currently on the list, A to Z by company.
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Software Engineer, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | AI/ML Engineer Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-07-14 | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) |
-| [Koho](https://jobs.ashbyhq.com/koho) | Junior Designer | Canada | Junior | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/koho/c92880e5-aad9-4fe1-8eb8-ba2785061246) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
@@ -47,8 +46,8 @@ Every role currently on the list, A to Z by company.
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Risk &amp; Credit Analyst | Toronto, ON | Junior | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4485726009) |
+| [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 **New** | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
-| [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Quality Engineering Intern Spring 2027 | Toronto, ON | Co-op/Intern (Spring 2027) | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Electrical Engineering Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-09 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician, Sample Preparation - Mineral Processing \(Entry Level position\) | Burnaby, BC | Junior | 2026-12-09 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) |

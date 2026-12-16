@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-15T05:15:06.729Z",
+  "updatedAt": "2026-12-16T03:45:29.134Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -295,23 +295,6 @@
    "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228",
    "posted": "2026-11-19",
    "firstSeen": "2026-11-19",
-   "baseline": false
-  },
-  {
-   "company": "Koho",
-   "boardKey": "ashby:koho",
-   "careersUrl": "https://jobs.ashbyhq.com/koho",
-   "title": "Junior Designer",
-   "location": "Canada",
-   "city": "Canada",
-   "province": null,
-   "ottawa": false,
-   "type": "Junior",
-   "field": "Product/Design",
-   "term": null,
-   "url": "https://jobs.ashbyhq.com/koho/c92880e5-aad9-4fe1-8eb8-ba2785061246",
-   "posted": "2026-10-29",
-   "firstSeen": "2026-10-29",
    "baseline": false
   },
   {
@@ -675,6 +658,23 @@
    "company": "Roblox",
    "boardKey": "greenhouse:roblox",
    "careersUrl": "https://job-boards.greenhouse.io/roblox",
+   "title": "[2027] Software Engineer, Rendering - Early Career",
+   "location": "Vancouver, BC",
+   "city": "Vancouver",
+   "province": "BC",
+   "ottawa": false,
+   "type": "New grad",
+   "field": "Software",
+   "term": null,
+   "url": "https://careers.roblox.com/jobs/8435829?gh_jid=8435829",
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "baseline": false
+  },
+  {
+   "company": "Roblox",
+   "boardKey": "greenhouse:roblox",
+   "careersUrl": "https://job-boards.greenhouse.io/roblox",
    "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
    "location": "Vancouver, BC",
    "city": "Vancouver",
@@ -720,23 +720,6 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990043003",
    "posted": "2026-09-09",
    "firstSeen": "2026-09-09",
-   "baseline": false
-  },
-  {
-   "company": "Rocket Lab",
-   "boardKey": "greenhouse:rocketlab",
-   "careersUrl": "https://job-boards.greenhouse.io/rocketlab",
-   "title": "Quality Engineering Intern Spring 2027",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Software",
-   "term": "Spring 2027",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8205829003",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17",
    "baseline": false
   },
   {
