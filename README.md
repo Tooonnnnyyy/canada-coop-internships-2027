@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-16 10:26 EST** (America/Toronto) · **60 open roles** from 178 employers (39 co-op/intern, 6 new grad, 15 junior) · **5 new this week** · **1 in Ottawa–Gatineau**
+**Last checked: 2026-12-16 18:05 EST** (America/Toronto) · **59 open roles** from 178 employers (38 co-op/intern, 6 new grad, 15 junior) · **5 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -24,15 +24,13 @@ Roles first posted or first seen in the last 7 days.
 
 Ottawa, Kanata, Gatineau and the National Capital Region.
 
-| Company | Role | Location | Type | Posted | Apply |
-| --- | --- | --- | --- | --- | --- |
-| [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Software Developer Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-09-18 | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) |
+_No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiring there that use other systems: [ask us to add one](../../issues/new?template=add-company.yml)._
 
 ## By type and field
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [12](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
+| Software | [11](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
 | Data/AI | [12](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [5](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [3](#co-op-intern-product-design) | 0 | [1](#junior-product-design) |
@@ -42,7 +40,7 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 ### Co-op/Intern
 
 <a id="co-op-intern-software"></a>
-#### Co-op/Intern – Software (12)
+#### Co-op/Intern – Software (11)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -53,7 +51,6 @@ Ottawa, Kanata, Gatineau and the National Capital Region.
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Factory Automation Engineering Intern - New Grad Opportunity | Burlington, ON | Co-op/Intern | 2026-10-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000152918940) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
-| [Magnet Forensics](https://jobs.lever.co/magnetforensics) | Software Developer Co-op \(Winter 2027\) | Waterloo, ON · Ottawa, ON | Co-op/Intern (Winter 2027) | 2026-09-18 | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Backend \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Fullstack \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Intern \(Summer\) | Toronto, ON | Co-op/Intern | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
