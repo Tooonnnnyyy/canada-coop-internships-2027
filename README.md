@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-16 18:05 EST** (America/Toronto) · **59 open roles** from 178 employers (38 co-op/intern, 6 new grad, 15 junior) · **5 new this week** · **0 in Ottawa–Gatineau**
+**Last checked: 2026-12-17 00:57 EST** (America/Toronto) · **58 open roles** from 178 employers (37 co-op/intern, 6 new grad, 15 junior) · **4 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -18,7 +18,6 @@ Roles first posted or first seen in the last 7 days.
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | Junior | 2026-12-14 **New** | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | Junior | 2026-12-14 **New** | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) |
 | [Asana](https://job-boards.greenhouse.io/asana) | Software Engineer Intern | Vancouver, BC | Co-op/Intern | 2026-12-10 **New** | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician, Sample Preparation - Mineral Processing \(Entry Level position\) | Burnaby, BC | Junior | 2026-12-09 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) |
 
 ## Ottawa–Gatineau
 
@@ -30,7 +29,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [11](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
+| Software | [10](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
 | Data/AI | [12](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [5](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [3](#co-op-intern-product-design) | 0 | [1](#junior-product-design) |
@@ -40,7 +39,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 ### Co-op/Intern
 
 <a id="co-op-intern-software"></a>
-#### Co-op/Intern – Software (11)
+#### Co-op/Intern – Software (10)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -51,7 +50,6 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Factory Automation Engineering Intern - New Grad Opportunity | Burlington, ON | Co-op/Intern | 2026-10-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000152918940) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Backend \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Fullstack \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Intern \(Summer\) | Toronto, ON | Co-op/Intern | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | Software Engineering Intern \(2027\) | Vancouver, BC | Co-op/Intern | 2023-08-04 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
@@ -183,12 +181,12 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician, Sample Preparation - Mineral Processing \(Entry Level position\) | Burnaby, BC | Junior | 2026-12-09 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician, Sample Preparation - Mineral Processing \(Entry Level position\) | Burnaby, BC | Junior | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) |
 | [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Payment Administrator \(Full-Time\) | Mississauga, ON | Junior | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6241879004) |
 
 ## By city
 
-[Toronto (38)](lists/city-toronto.md) · [Vancouver (8)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (37)](lists/city-toronto.md) · [Vancouver (8)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 

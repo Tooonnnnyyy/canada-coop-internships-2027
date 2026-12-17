@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-16T23:05:56.119Z",
+  "updatedAt": "2026-12-17T05:57:39.120Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -482,23 +482,6 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002",
    "posted": "2026-09-28",
    "firstSeen": "2026-09-28",
-   "baseline": false
-  },
-  {
-   "company": "Lyft",
-   "boardKey": "greenhouse:lyft",
-   "careersUrl": "https://job-boards.greenhouse.io/lyft",
-   "title": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Software",
-   "term": "Summer 2027",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
-   "posted": "2026-09-11",
-   "firstSeen": "2026-09-11",
    "baseline": false
   },
   {
