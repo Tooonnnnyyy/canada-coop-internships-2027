@@ -4,7 +4,7 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-58 roles. [Back to the main list](../README.md)
+57 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -21,7 +21,6 @@ Every role currently on the list, A to Z by company.
 | [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Payment Administrator \(Full-Time\) | Mississauga, ON | Junior | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6241879004) |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | Software Engineering Intern \(2027\) | Vancouver, BC | Co-op/Intern | 2023-08-04 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | Machine Learning Intern | Montreal, QC | Co-op/Intern | 2026-08-07 | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
-| [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Strategic Sourcing &amp; Third-Party Management , Winter 2027 | Toronto, ON · Saskatoon, SK | Co-op/Intern (Winter 2027) | 2026-10-27 | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) |
 | [EQ Bank](https://jobs.lever.co/eqbank) | Intern - Software Engineer, Winter 2027 | Toronto, ON | Co-op/Intern (Winter 2027) | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | AI/ML Engineer Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-07-14 | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) |
