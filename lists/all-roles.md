@@ -4,7 +4,7 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-57 roles. [Back to the main list](../README.md)
+56 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,6 @@ Every role currently on the list, A to Z by company.
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Factory Automation Engineering Intern - New Grad Opportunity | Burlington, ON | Co-op/Intern | 2026-10-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000152918940) |
 | [Brex](https://job-boards.greenhouse.io/brex) | Brex Rotational Program | Vancouver, BC | New grad | 2026-10-02 | [Apply](https://www.brex.com/careers/8864170002?gh_jid=8864170002) |
-| [Cerebras](https://jobs.ashbyhq.com/cerebras) | DevOps Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) |
 | [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Payment Administrator \(Full-Time\) | Mississauga, ON | Junior | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6241879004) |
 | [Databricks](https://job-boards.greenhouse.io/databricks) | Software Engineering Intern \(2027\) | Vancouver, BC | Co-op/Intern | 2023-08-04 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | Machine Learning Intern | Montreal, QC | Co-op/Intern | 2026-08-07 | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |

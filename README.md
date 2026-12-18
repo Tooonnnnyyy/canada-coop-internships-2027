@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-18 10:03 EST** (America/Toronto) · **57 open roles** from 178 employers (36 co-op/intern, 6 new grad, 15 junior) · **3 new this week** · **0 in Ottawa–Gatineau**
+**Last checked: 2026-12-18 15:34 EST** (America/Toronto) · **56 open roles** from 178 employers (36 co-op/intern, 5 new grad, 15 junior) · **3 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -28,7 +28,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [10](#co-op-intern-software) | [4](#new-grad-software) | [9](#junior-software) |
+| Software | [10](#co-op-intern-software) | [3](#new-grad-software) | [9](#junior-software) |
 | Data/AI | [12](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [5](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [3](#co-op-intern-product-design) | 0 | [1](#junior-product-design) |
@@ -112,14 +112,13 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 ### New grad
 
 <a id="new-grad-software"></a>
-#### New grad – Software (4)
+#### New grad – Software (3)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 **New** | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Early Career — Immediate Start | Toronto, ON | New grad | 2026-09-17 | [Apply](https://stripe.com/jobs/search?gh_jid=8212517) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, New Grad | Toronto, ON | New grad | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8157838) |
-| [Cerebras](https://jobs.ashbyhq.com/cerebras) | DevOps Engineer - New Grad 2026 | Toronto, ON | New grad | 2026-05-11 | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) |
 
 <a id="new-grad-business-finance-ops"></a>
 #### New grad – Business/Finance/Ops (1)
@@ -184,7 +183,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 ## By city
 
-[Toronto (36)](lists/city-toronto.md) · [Vancouver (8)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (35)](lists/city-toronto.md) · [Vancouver (8)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 

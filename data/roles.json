@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-18T15:03:47.813Z",
+  "updatedAt": "2026-12-18T20:34:07.675Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -159,23 +159,6 @@
    "url": "https://www.brex.com/careers/8864170002?gh_jid=8864170002",
    "posted": "2026-10-02",
    "firstSeen": "2026-10-02",
-   "baseline": false
-  },
-  {
-   "company": "Cerebras",
-   "boardKey": "ashby:cerebras",
-   "careersUrl": "https://jobs.ashbyhq.com/cerebras",
-   "title": "DevOps Engineer - New Grad 2026",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "New grad",
-   "field": "Software",
-   "term": null,
-   "url": "https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735",
-   "posted": "2026-05-11",
-   "firstSeen": "2026-05-11",
    "baseline": false
   },
   {
