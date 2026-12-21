@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-21T05:46:45.282Z",
+  "updatedAt": "2026-12-21T17:57:14.038Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -210,23 +210,6 @@
    "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
    "posted": "2026-08-07",
    "firstSeen": "2026-08-07",
-   "baseline": false
-  },
-  {
-   "company": "EQ Bank",
-   "boardKey": "lever:eqbank",
-   "careersUrl": "https://jobs.lever.co/eqbank",
-   "title": "Intern - Software Engineer, Winter 2027",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Software",
-   "term": "Winter 2027",
-   "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3",
-   "posted": "2026-10-08",
-   "firstSeen": "2026-10-08",
    "baseline": false
   },
   {
@@ -726,23 +709,6 @@
    "company": "Stripe",
    "boardKey": "greenhouse:stripe",
    "careersUrl": "https://job-boards.greenhouse.io/stripe",
-   "title": "Data Analyst, Intern",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Data/AI",
-   "term": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8194287",
-   "posted": "2026-10-01",
-   "firstSeen": "2026-10-01",
-   "baseline": false
-  },
-  {
-   "company": "Stripe",
-   "boardKey": "greenhouse:stripe",
-   "careersUrl": "https://job-boards.greenhouse.io/stripe",
    "title": "Master's Machine Learning Engineer, Intern",
    "location": "Toronto, ON",
    "city": "Toronto",
@@ -754,23 +720,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "posted": "2026-10-30",
    "firstSeen": "2026-10-30",
-   "baseline": false
-  },
-  {
-   "company": "Stripe",
-   "boardKey": "greenhouse:stripe",
-   "careersUrl": "https://job-boards.greenhouse.io/stripe",
-   "title": "PhD Data Scientist, Intern",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Data/AI",
-   "term": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
-   "posted": "2026-10-01",
-   "firstSeen": "2026-10-01",
    "baseline": false
   },
   {
