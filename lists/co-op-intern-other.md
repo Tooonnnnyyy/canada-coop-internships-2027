@@ -8,7 +8,7 @@ Co-op/Intern roles in Canada, field: Other.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/SGS/744000163923040) |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Extractive Metallurgy - 8, 12-or 16-month Coop positions | Ontario | Co-op/Intern | 2026-09-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000149952269) |
 

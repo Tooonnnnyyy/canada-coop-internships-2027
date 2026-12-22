@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-21 12:57 EST** (America/Toronto) · **53 open roles** from 178 employers (33 co-op/intern, 5 new grad, 15 junior) · **3 new this week** · **0 in Ottawa–Gatineau**
+**Last checked: 2026-12-21 21:11 EST** (America/Toronto) · **53 open roles** from 178 employers (33 co-op/intern, 5 new grad, 15 junior) · **2 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -14,9 +14,8 @@ Roles first posted or first seen in the last 7 days.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 **New** | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
-| [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | Junior | 2026-12-14 **New** | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
-| [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | Junior | 2026-12-14 **New** | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) |
 
 ## Ottawa–Gatineau
 
@@ -102,7 +101,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/SGS/744000163923040) |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Extractive Metallurgy - 8, 12-or 16-month Coop positions | Ontario | Co-op/Intern | 2026-09-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000149952269) |
 
@@ -138,8 +137,8 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | Junior | 2026-12-14 **New** | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
-| [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | Junior | 2026-12-14 **New** | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) |
+| [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | Junior | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
+| [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | Junior | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend | Remote \(Canada\) | Junior | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
