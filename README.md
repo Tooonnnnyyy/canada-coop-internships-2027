@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-21 21:11 EST** (America/Toronto) · **53 open roles** from 178 employers (33 co-op/intern, 5 new grad, 15 junior) · **2 new this week** · **0 in Ottawa–Gatineau**
+**Last checked: 2026-12-22 06:41 EST** (America/Toronto) · **54 open roles** from 178 employers (33 co-op/intern, 5 new grad, 16 junior) · **3 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -14,6 +14,7 @@ Roles first posted or first seen in the last 7 days.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I | Remote \(Canada\) | Junior | 2026-12-22 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8234910003) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 **New** | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
 
@@ -27,7 +28,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [9](#co-op-intern-software) | [3](#new-grad-software) | [9](#junior-software) |
+| Software | [9](#co-op-intern-software) | [3](#new-grad-software) | [10](#junior-software) |
 | Data/AI | [10](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [5](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [3](#co-op-intern-product-design) | 0 | [1](#junior-product-design) |
@@ -133,10 +134,11 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 ### Junior
 
 <a id="junior-software"></a>
-#### Junior – Software (9)
+#### Junior – Software (10)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I | Remote \(Canada\) | Junior | 2026-12-22 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8234910003) |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | Junior | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | Junior | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |

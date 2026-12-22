@@ -4,10 +4,11 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-53 roles. [Back to the main list](../README.md)
+54 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I | Remote \(Canada\) | Junior | 2026-12-22 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8234910003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend | Remote \(Canada\) | Junior | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | Junior | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
