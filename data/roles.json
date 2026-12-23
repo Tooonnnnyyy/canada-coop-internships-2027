@@ -1,10 +1,11 @@
 {
  "meta": {
-  "updatedAt": "2026-12-23T11:32:51.562Z",
+  "updatedAt": "2026-12-23T19:02:59.495Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
-   "greenhouse:apolloio"
+   "greenhouse:apolloio",
+   "greenhouse:coursera"
   ]
  },
  "roles": [
@@ -38,23 +39,6 @@
    "field": "Hardware/Electrical",
    "term": "Summer 2027",
    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017595064",
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-22",
-   "baseline": false
-  },
-  {
-   "company": "Affirm",
-   "boardKey": "greenhouse:affirm",
-   "careersUrl": "https://job-boards.greenhouse.io/affirm",
-   "title": "Software Engineer I",
-   "location": "Remote (Canada)",
-   "city": "Remote (Canada)",
-   "province": null,
-   "ottawa": false,
-   "type": "Junior",
-   "field": "Software",
-   "term": null,
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
    "posted": "2026-12-22",
    "firstSeen": "2026-12-22",
    "baseline": false
@@ -264,6 +248,23 @@
    "baseline": false
   },
   {
+   "company": "Float",
+   "boardKey": "ashby:float",
+   "careersUrl": "https://jobs.ashbyhq.com/float",
+   "title": "Internship Program",
+   "location": "Toronto, ON",
+   "city": "Toronto",
+   "province": "ON",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Other",
+   "term": null,
+   "url": "https://jobs.ashbyhq.com/Float/0b14d440-6cfa-4d26-bf03-dbc303264fa4",
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "baseline": false
+  },
+  {
    "company": "Georgian",
    "boardKey": "ashby:georgian",
    "careersUrl": "https://jobs.ashbyhq.com/georgian",
@@ -295,23 +296,6 @@
    "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228",
    "posted": "2026-11-19",
    "firstSeen": "2026-11-19",
-   "baseline": false
-  },
-  {
-   "company": "Kepler Communications",
-   "boardKey": "lever:kepler",
-   "careersUrl": "https://jobs.lever.co/kepler",
-   "title": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
-   "location": "Toronto, ON",
-   "city": "Toronto",
-   "province": "ON",
-   "ottawa": false,
-   "type": "Co-op/Intern",
-   "field": "Hardware/Electrical",
-   "term": "Summer 2027",
-   "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-22",
    "baseline": false
   },
   {
@@ -624,7 +608,7 @@
    "company": "MongoDB",
    "boardKey": "greenhouse:mongodb",
    "careersUrl": "https://job-boards.greenhouse.io/mongodb",
-   "title": "Sales Intern",
+   "title": "2027 - Sales Intern, Toronto",
    "location": "Toronto, ON",
    "city": "Toronto",
    "province": "ON",

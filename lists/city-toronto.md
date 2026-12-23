@@ -8,9 +8,9 @@ All roles in Toronto.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Embedded Software Engineering Intern \(May 2027\) \(4 - 12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) |
+| [Float](https://jobs.ashbyhq.com/float) | Internship Program | Toronto, ON | Co-op/Intern | 2026-12-23 **New** | [Apply](https://jobs.ashbyhq.com/Float/0b14d440-6cfa-4d26-bf03-dbc303264fa4) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
-| [MongoDB](https://job-boards.greenhouse.io/mongodb) | Sales Intern | Toronto, ON | Co-op/Intern | 2026-12-22 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | 2027 - Sales Intern, Toronto | Toronto, ON | Co-op/Intern | 2026-12-22 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 **New** | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
