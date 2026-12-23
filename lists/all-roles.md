@@ -4,10 +4,12 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-54 roles. [Back to the main list](../README.md)
+60 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [AbbVie](https://careers.smartrecruiters.com/AbbVie) | New Graduate Internship Program – Summer 2027 | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
+| [AbbVie](https://careers.smartrecruiters.com/AbbVie) | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I | Remote \(Canada\) | Junior | 2026-12-22 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8234910003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend | Remote \(Canada\) | Junior | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
@@ -23,6 +25,9 @@ Every role currently on the list, A to Z by company.
 | [Epic Games](https://job-boards.greenhouse.io/epicgames) | Machine Learning Intern | Montreal, QC | Co-op/Intern | 2026-08-07 | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | Physical AI &amp; Robotics Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
 | [Georgian](https://jobs.ashbyhq.com/georgian) | AI/ML Engineer Intern \(2027\) | Toronto, ON | Co-op/Intern | 2026-07-14 | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Embedded Software Engineering Intern \(May 2027\) \(4 - 12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 **New** | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
@@ -39,10 +44,11 @@ Every role currently on the list, A to Z by company.
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Fullstack \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Software Engineer Intern, Machine Learning \(Summer 2027 - Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | UX Research Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | Sales Intern | Toronto, ON | Co-op/Intern | 2026-12-22 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Risk &amp; Credit Analyst | Toronto, ON | Junior | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4485726009) |
-| [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 **New** | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
+| [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Electrical Engineering Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-09 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |

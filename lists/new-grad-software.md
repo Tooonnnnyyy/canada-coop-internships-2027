@@ -8,7 +8,7 @@ New grad roles in Canada, field: Software.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 **New** | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
+| [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Early Career — Immediate Start | Toronto, ON | New grad | 2026-09-17 | [Apply](https://stripe.com/jobs/search?gh_jid=8212517) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, New Grad | Toronto, ON | New grad | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8157838) |
 

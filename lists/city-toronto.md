@@ -4,10 +4,14 @@ All roles in Toronto.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-32 roles. [Back to the main list](../README.md)
+36 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Embedded Software Engineering Intern \(May 2027\) \(4 - 12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | Sales Intern | Toronto, ON | Co-op/Intern | 2026-12-22 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 **New** | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto, ON | Junior | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |

@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-22 14:23 EST** (America/Toronto) · **54 open roles** from 178 employers (33 co-op/intern, 5 new grad, 16 junior) · **3 new this week** · **0 in Ottawa–Gatineau**
+**Last checked: 2026-12-22 19:31 EST** (America/Toronto) · **60 open roles** from 178 employers (39 co-op/intern, 5 new grad, 16 junior) · **8 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -14,9 +14,14 @@ Roles first posted or first seen in the last 7 days.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [AbbVie](https://careers.smartrecruiters.com/AbbVie) | New Graduate Internship Program – Summer 2027 | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
+| [AbbVie](https://careers.smartrecruiters.com/AbbVie) | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I | Remote \(Canada\) | Junior | 2026-12-22 **New** | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8234910003) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Embedded Software Engineering Intern \(May 2027\) \(4 - 12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | Sales Intern | Toronto, ON | Co-op/Intern | 2026-12-22 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
-| [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 **New** | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 **New** | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
 
 ## Ottawa–Gatineau
 
@@ -30,9 +35,9 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 | --- | --- | --- | --- |
 | Software | [9](#co-op-intern-software) | [3](#new-grad-software) | [10](#junior-software) |
 | Data/AI | [10](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
-| Hardware/Electrical | [5](#co-op-intern-hardware-electrical) | 0 | 0 |
+| Hardware/Electrical | [10](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [3](#co-op-intern-product-design) | 0 | [1](#junior-product-design) |
-| Business/Finance/Ops | [3](#co-op-intern-business-finance-ops) | [1](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
+| Business/Finance/Ops | [4](#co-op-intern-business-finance-ops) | [1](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
 | Other | [3](#co-op-intern-other) | [1](#new-grad-other) | [2](#junior-other) |
 
 ### Co-op/Intern
@@ -69,10 +74,15 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 | [Waabi](https://jobs.lever.co/waabi) | Research Internship/Co-op | Toronto, ON | Co-op/Intern | 2025-12-18 | [Apply](https://jobs.lever.co/waabi/0fd4e30b-9bd1-4b53-9043-6088457363cb) |
 
 <a id="co-op-intern-hardware-electrical"></a>
-#### Co-op/Intern – Hardware/Electrical (5)
+#### Co-op/Intern – Hardware/Electrical (10)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [AbbVie](https://careers.smartrecruiters.com/AbbVie) | New Graduate Internship Program – Summer 2027 | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
+| [AbbVie](https://careers.smartrecruiters.com/AbbVie) | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Embedded Software Engineering Intern \(May 2027\) \(4 - 12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 **New** | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Hardware Field Quality Engineer Intern \(Summer 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Stagiaire en ingénierie de la qualité terrain, matériel \(été 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Industrialization Engineer Intern \(Summer 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
@@ -89,10 +99,11 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 | [Lyft](https://job-boards.greenhouse.io/lyft) | UX Research Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
 
 <a id="co-op-intern-business-finance-ops"></a>
-#### Co-op/Intern – Business/Finance/Ops (3)
+#### Co-op/Intern – Business/Finance/Ops (4)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | Sales Intern | Toronto, ON | Co-op/Intern | 2026-12-22 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake) | Sales Development Representative Intern \(Summer 2027, Toronto\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | [Waabi](https://jobs.lever.co/waabi) | Safety Methodologies Internship/Co-op 2027 | Toronto, ON | Co-op/Intern | 2026-09-10 | [Apply](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f) |
@@ -113,7 +124,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 **New** | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
+| [Roblox](https://job-boards.greenhouse.io/roblox) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | New grad | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Early Career — Immediate Start | Toronto, ON | New grad | 2026-09-17 | [Apply](https://stripe.com/jobs/search?gh_jid=8212517) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, New Grad | Toronto, ON | New grad | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8157838) |
 
@@ -181,7 +192,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 ## By city
 
-[Toronto (32)](lists/city-toronto.md) · [Vancouver (8)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (36)](lists/city-toronto.md) · [Vancouver (8)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 

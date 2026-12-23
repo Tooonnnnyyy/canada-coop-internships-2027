@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-22T19:23:17.513Z",
+  "updatedAt": "2026-12-23T00:31:14.259Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -8,6 +8,40 @@
   ]
  },
  "roles": [
+  {
+   "company": "AbbVie",
+   "boardKey": "smartrecruiters:AbbVie",
+   "careersUrl": "https://careers.smartrecruiters.com/AbbVie",
+   "title": "New Graduate Internship Program – Summer 2027",
+   "location": "Montreal, QC",
+   "city": "Montreal",
+   "province": "QC",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Hardware/Electrical",
+   "term": "Summer 2027",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017595316",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22",
+   "baseline": false
+  },
+  {
+   "company": "AbbVie",
+   "boardKey": "smartrecruiters:AbbVie",
+   "careersUrl": "https://careers.smartrecruiters.com/AbbVie",
+   "title": "Stage d’été 2027 pour nouveaux diplômés",
+   "location": "Montreal, QC",
+   "city": "Montreal",
+   "province": "QC",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Hardware/Electrical",
+   "term": "Summer 2027",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017595064",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22",
+   "baseline": false
+  },
   {
    "company": "Affirm",
    "boardKey": "greenhouse:affirm",
@@ -261,6 +295,57 @@
    "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228",
    "posted": "2026-11-19",
    "firstSeen": "2026-11-19",
+   "baseline": false
+  },
+  {
+   "company": "Kepler Communications",
+   "boardKey": "lever:kepler",
+   "careersUrl": "https://jobs.lever.co/kepler",
+   "title": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
+   "location": "Toronto, ON",
+   "city": "Toronto",
+   "province": "ON",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Hardware/Electrical",
+   "term": "Summer 2027",
+   "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22",
+   "baseline": false
+  },
+  {
+   "company": "Kepler Communications",
+   "boardKey": "lever:kepler",
+   "careersUrl": "https://jobs.lever.co/kepler",
+   "title": "Mechanical Analysis Intern (May 2027) (12 months)",
+   "location": "Toronto, ON",
+   "city": "Toronto",
+   "province": "ON",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Hardware/Electrical",
+   "term": "Summer 2027",
+   "url": "https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22",
+   "baseline": false
+  },
+  {
+   "company": "Kepler Communications",
+   "boardKey": "lever:kepler",
+   "careersUrl": "https://jobs.lever.co/kepler",
+   "title": "RF Engineering Intern (May 2027) (8-16 months)",
+   "location": "Toronto, ON",
+   "city": "Toronto",
+   "province": "ON",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Hardware/Electrical",
+   "term": "Summer 2027",
+   "url": "https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-16",
    "baseline": false
   },
   {
@@ -533,6 +618,23 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002",
    "posted": "2026-09-11",
    "firstSeen": "2026-09-11",
+   "baseline": false
+  },
+  {
+   "company": "MongoDB",
+   "boardKey": "greenhouse:mongodb",
+   "careersUrl": "https://job-boards.greenhouse.io/mongodb",
+   "title": "Sales Intern",
+   "location": "Toronto, ON",
+   "city": "Toronto",
+   "province": "ON",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Business/Finance/Ops",
+   "term": null,
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22",
    "baseline": false
   },
   {
