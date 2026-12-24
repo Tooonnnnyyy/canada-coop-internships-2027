@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-23T19:02:59.495Z",
+  "updatedAt": "2026-12-24T00:26:16.990Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -302,6 +302,23 @@
    "company": "Kepler Communications",
    "boardKey": "lever:kepler",
    "careersUrl": "https://jobs.lever.co/kepler",
+   "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
+   "location": "Toronto, ON",
+   "city": "Toronto",
+   "province": "ON",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Software",
+   "term": "Summer 2027",
+   "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "baseline": false
+  },
+  {
+   "company": "Kepler Communications",
+   "boardKey": "lever:kepler",
+   "careersUrl": "https://jobs.lever.co/kepler",
    "title": "Mechanical Analysis Intern (May 2027) (12 months)",
    "location": "Toronto, ON",
    "city": "Toronto",
@@ -330,6 +347,23 @@
    "url": "https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31",
    "posted": "2026-12-16",
    "firstSeen": "2026-12-16",
+   "baseline": false
+  },
+  {
+   "company": "Kepler Communications",
+   "boardKey": "lever:kepler",
+   "careersUrl": "https://jobs.lever.co/kepler",
+   "title": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
+   "location": "Toronto, ON",
+   "city": "Toronto",
+   "province": "ON",
+   "ottawa": false,
+   "type": "Co-op/Intern",
+   "field": "Software",
+   "term": "Summer 2027",
+   "url": "https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25",
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23",
    "baseline": false
   },
   {
@@ -619,6 +653,23 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
    "posted": "2026-12-22",
    "firstSeen": "2026-12-22",
+   "baseline": false
+  },
+  {
+   "company": "MongoDB",
+   "boardKey": "greenhouse:mongodb",
+   "careersUrl": "https://job-boards.greenhouse.io/mongodb",
+   "title": "Associate Technical Services Engineer",
+   "location": "Vancouver, BC",
+   "city": "Vancouver",
+   "province": "BC",
+   "ottawa": false,
+   "type": "Junior",
+   "field": "Software",
+   "term": null,
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8474124",
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23",
    "baseline": false
   },
   {

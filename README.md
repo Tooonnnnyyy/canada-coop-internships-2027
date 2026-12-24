@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-23 14:02 EST** (America/Toronto) · **59 open roles** from 177 employers (39 co-op/intern, 5 new grad, 15 junior) · **7 new this week** · **0 in Ottawa–Gatineau**
+**Last checked: 2026-12-23 19:26 EST** (America/Toronto) · **62 open roles** from 177 employers (41 co-op/intern, 5 new grad, 16 junior) · **9 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -15,12 +15,14 @@ Roles first posted or first seen in the last 7 days.
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Float](https://jobs.ashbyhq.com/float) | Internship Program | Toronto, ON | Co-op/Intern | 2026-12-23 **New** | [Apply](https://jobs.ashbyhq.com/Float/0b14d440-6cfa-4d26-bf03-dbc303264fa4) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Guidance, Navigation and Control \(GNC\) Software Intern \(May 2027\) \(8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Systems Verification and Validation Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | Associate Technical Services Engineer | Vancouver, BC | Junior | 2026-12-23 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8474124) |
 | [AbbVie](https://careers.smartrecruiters.com/AbbVie) | New Graduate Internship Program – Summer 2027 | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
 | [AbbVie](https://careers.smartrecruiters.com/AbbVie) | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
 | [MongoDB](https://job-boards.greenhouse.io/mongodb) | 2027 - Sales Intern, Toronto | Toronto, ON | Co-op/Intern | 2026-12-22 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 **New** | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
 
 ## Ottawa–Gatineau
 
@@ -32,7 +34,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 | Field | Co-op/Intern | New grad | Junior |
 | --- | --- | --- | --- |
-| Software | [9](#co-op-intern-software) | [3](#new-grad-software) | [9](#junior-software) |
+| Software | [11](#co-op-intern-software) | [3](#new-grad-software) | [10](#junior-software) |
 | Data/AI | [10](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [9](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [3](#co-op-intern-product-design) | 0 | [1](#junior-product-design) |
@@ -42,10 +44,12 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 ### Co-op/Intern
 
 <a id="co-op-intern-software"></a>
-#### Co-op/Intern – Software (9)
+#### Co-op/Intern – Software (11)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Guidance, Navigation and Control \(GNC\) Software Intern \(May 2027\) \(8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Systems Verification and Validation Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |
 | [Asana](https://job-boards.greenhouse.io/asana) | Software Engineer Intern | Vancouver, BC | Co-op/Intern | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Telus Digital](https://jobs.ashbyhq.com/telus-digital) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-10-23 | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
@@ -80,7 +84,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 | [AbbVie](https://careers.smartrecruiters.com/AbbVie) | New Graduate Internship Program – Summer 2027 | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
 | [AbbVie](https://careers.smartrecruiters.com/AbbVie) | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 **New** | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Hardware Field Quality Engineer Intern \(Summer 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Stagiaire en ingénierie de la qualité terrain, matériel \(été 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-10-02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Industrialization Engineer Intern \(Summer 2027\) | Longueuil, QC | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
@@ -144,10 +148,11 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 ### Junior
 
 <a id="junior-software"></a>
-#### Junior – Software (9)
+#### Junior – Software (10)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [MongoDB](https://job-boards.greenhouse.io/mongodb) | Associate Technical Services Engineer | Vancouver, BC | Junior | 2026-12-23 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8474124) |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Infrastructure | Vancouver, BC | Junior | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
 | [Amplitude](https://jobs.ashbyhq.com/amplitude) | Software Engineer I, Session Replay - Product Engineering | Vancouver, BC | Junior | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) |
 | [Affirm](https://job-boards.greenhouse.io/affirm) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | Junior | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
@@ -190,7 +195,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 ## By city
 
-[Toronto (36)](lists/city-toronto.md) · [Vancouver (8)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (38)](lists/city-toronto.md) · [Vancouver (9)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 
