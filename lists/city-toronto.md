@@ -4,7 +4,7 @@ All roles in Toronto.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-38 roles. [Back to the main list](../README.md)
+37 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,6 @@ All roles in Toronto.
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Data Analyst | Toronto, ON | Junior | 2026-10-23 | [Apply](https://www.konrad.com/careers/job/8043218003?gh_jid=8043218003) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
 | [Pinterest](https://job-boards.greenhouse.io/pinterest) | Software Engineering Intern 2027 \(Toronto\) | Toronto, ON | Co-op/Intern | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
-| [Lyft](https://job-boards.greenhouse.io/lyft) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 | [Lyft](https://job-boards.greenhouse.io/lyft) | Content Design Intern \(Summer 2027\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
 | [Rocket Lab](https://job-boards.greenhouse.io/rocketlab) | Business Development Intern Summer 2027 | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
