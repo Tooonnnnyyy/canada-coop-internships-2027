@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-29 07:38 EST** (America/Toronto) · **61 open roles** from 177 employers (40 co-op/intern, 5 new grad, 16 junior) · **8 new this week** · **0 in Ottawa–Gatineau**
+**Last checked: 2026-12-29 17:14 EST** (America/Toronto) · **62 open roles** from 177 employers (40 co-op/intern, 5 new grad, 17 junior) · **9 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -14,6 +14,7 @@ Roles first posted or first seen in the last 7 days.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Accounts Payable Analyst | Toronto, ON | Junior | 2026-12-29 **New** | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6308284004) |
 | [Float](https://jobs.ashbyhq.com/float) | Internship Program | Toronto, ON | Co-op/Intern | 2026-12-23 **New** | [Apply](https://jobs.ashbyhq.com/Float/0b14d440-6cfa-4d26-bf03-dbc303264fa4) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Guidance, Navigation and Control \(GNC\) Software Intern \(May 2027\) \(8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Systems Verification and Validation Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |
@@ -37,7 +38,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 | Data/AI | [10](#co-op-intern-data-ai) | 0 | [1](#junior-data-ai) |
 | Hardware/Electrical | [9](#co-op-intern-hardware-electrical) | 0 | 0 |
 | Product/Design | [3](#co-op-intern-product-design) | 0 | [1](#junior-product-design) |
-| Business/Finance/Ops | [4](#co-op-intern-business-finance-ops) | [1](#new-grad-business-finance-ops) | [2](#junior-business-finance-ops) |
+| Business/Finance/Ops | [4](#co-op-intern-business-finance-ops) | [1](#new-grad-business-finance-ops) | [3](#junior-business-finance-ops) |
 | Other | [4](#co-op-intern-other) | [1](#new-grad-other) | [2](#junior-other) |
 
 ### Co-op/Intern
@@ -176,10 +177,11 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate UX/UI Designer | Toronto, ON | Junior | 2026-09-23 | [Apply](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |
 
 <a id="junior-business-finance-ops"></a>
-#### Junior – Business/Finance/Ops (2)
+#### Junior – Business/Finance/Ops (3)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Accounts Payable Analyst | Toronto, ON | Junior | 2026-12-29 **New** | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6308284004) |
 | [Konrad](https://job-boards.greenhouse.io/konradgroup) | Associate Consultant | Toronto, ON | Junior | 2026-12-01 | [Apply](https://www.konrad.com/careers/job/8221784003?gh_jid=8221784003) |
 | [Questrade](https://job-boards.greenhouse.io/questrade) | Junior Risk &amp; Credit Analyst | Toronto, ON | Junior | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4485726009) |
 
@@ -193,7 +195,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 
 ## By city
 
-[Toronto (37)](lists/city-toronto.md) · [Vancouver (9)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
+[Toronto (38)](lists/city-toronto.md) · [Vancouver (9)](lists/city-vancouver.md) · [All roles A to Z](lists/all-roles.md)
 
 ## 简体中文
 

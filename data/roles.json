@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-29T12:38:59.342Z",
+  "updatedAt": "2026-12-29T22:14:32.054Z",
   "baselineDate": "2026-11-26",
   "boards": 179,
   "boardsFailed": [
@@ -194,6 +194,23 @@
    "url": "https://www.brex.com/careers/8864170002?gh_jid=8864170002",
    "posted": "2026-10-02",
    "firstSeen": "2026-10-02",
+   "baseline": false
+  },
+  {
+   "company": "Clutch",
+   "boardKey": "greenhouse:clutch",
+   "careersUrl": "https://job-boards.greenhouse.io/clutch",
+   "title": "Jr. Accounts Payable Analyst",
+   "location": "Toronto, ON",
+   "city": "Toronto",
+   "province": "ON",
+   "ottawa": false,
+   "type": "Junior",
+   "field": "Business/Finance/Ops",
+   "term": null,
+   "url": "https://job-boards.greenhouse.io/clutch/jobs/6308284004",
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29",
    "baseline": false
   },
   {
