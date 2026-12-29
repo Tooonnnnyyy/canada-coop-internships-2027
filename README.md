@@ -4,7 +4,7 @@ Co-op, internship, new-grad and junior roles in Canada, pulled straight from emp
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-**Last checked: 2026-12-28 14:07 EST** (America/Toronto) · **61 open roles** from 177 employers (40 co-op/intern, 5 new grad, 16 junior) · **9 new this week** · **0 in Ottawa–Gatineau**
+**Last checked: 2026-12-28 21:59 EST** (America/Toronto) · **61 open roles** from 177 employers (40 co-op/intern, 5 new grad, 16 junior) · **8 new this week** · **0 in Ottawa–Gatineau**
 
 [New this week](#new-this-week) · [Ottawa–Gatineau](#ottawagatineau) · [By type and field](#by-type-and-field) · [By city](#by-city) · [How this list works](#how-this-list-works) · [简体中文](#简体中文) · [Missing a company?](#missing-a-company)
 
@@ -22,7 +22,6 @@ Roles first posted or first seen in the last 7 days.
 | [AbbVie](https://careers.smartrecruiters.com/AbbVie) | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 **New** | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
 | [MongoDB](https://job-boards.greenhouse.io/mongodb) | 2027 - Sales Intern, Toronto | Toronto, ON | Co-op/Intern | 2026-12-22 **New** | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
 
 ## Ottawa–Gatineau
 
@@ -115,7 +114,7 @@ _No open Ottawa–Gatineau roles on the tracked boards right now. Employers hiri
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Float](https://jobs.ashbyhq.com/float) | Internship Program | Toronto, ON | Co-op/Intern | 2026-12-23 **New** | [Apply](https://jobs.ashbyhq.com/Float/0b14d440-6cfa-4d26-bf03-dbc303264fa4) |
-| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 **New** | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
+| [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Summer Student | Quebec | Co-op/Intern (Summer) | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/SGS/744000168305435) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Quality &amp; Continuous Improvement Intern | Ontario | Co-op/Intern | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) |
 | [SGS](https://careers.smartrecruiters.com/SGS) | Laboratory Technician - Extractive Metallurgy - 8, 12-or 16-month Coop positions | Ontario | Co-op/Intern | 2026-09-16 | [Apply](https://jobs.smartrecruiters.com/SGS/744000149952269) |
 
