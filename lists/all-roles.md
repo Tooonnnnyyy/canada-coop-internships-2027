@@ -4,7 +4,7 @@ Every role currently on the list, A to Z by company.
 
 **Track these roles, get a résumé tailored to each one and let your own AI agent do the busywork: free with [Carilot](https://careeros-ca.vercel.app/?utm_source=github&utm_medium=list&utm_campaign=canada-coop-2027).**
 
-62 roles. [Back to the main list](../README.md)
+61 roles. [Back to the main list](../README.md)
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -64,7 +64,6 @@ Every role currently on the list, A to Z by company.
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Early Career — Immediate Start | Toronto, ON | New grad | 2026-09-17 | [Apply](https://stripe.com/jobs/search?gh_jid=8212517) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, Intern \(Summer\) | Toronto, ON | Co-op/Intern | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | [Stripe](https://job-boards.greenhouse.io/stripe) | Software Engineer, New Grad | Toronto, ON | New grad | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8157838) |
-| [Telus Digital](https://jobs.ashbyhq.com/telus-digital) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-10-23 | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Software Engineer in Test | Toronto, ON | Junior | 2026-10-02 | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
 | [Veeva](https://jobs.lever.co/veeva) | Associate Quality Engineer | Toronto, ON | Junior | 2026-08-28 | [Apply](https://jobs.lever.co/veeva/7c9942bc-eaa5-482b-abd5-d525364e6484) |
 | [Waabi](https://jobs.lever.co/waabi) | Safety Methodologies Internship/Co-op 2027 | Toronto, ON | Co-op/Intern | 2026-09-10 | [Apply](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f) |
