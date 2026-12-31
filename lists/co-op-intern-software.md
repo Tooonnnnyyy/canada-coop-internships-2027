@@ -8,8 +8,8 @@ Co-op/Intern roles in Canada, field: Software.
 
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Guidance, Navigation and Control \(GNC\) Software Intern \(May 2027\) \(8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Systems Verification and Validation Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Guidance, Navigation and Control \(GNC\) Software Intern \(May 2027\) \(8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Systems Verification and Validation Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |
 | [Asana](https://job-boards.greenhouse.io/asana) | Software Engineer Intern | Vancouver, BC | Co-op/Intern | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | [Roblox](https://job-boards.greenhouse.io/roblox) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC | Co-op/Intern (Summer 2027) | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Bosch](https://careers.smartrecruiters.com/BoschGroup) | Factory Automation Engineering Intern - New Grad Opportunity | Burlington, ON | Co-op/Intern | 2026-10-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000152918940) |

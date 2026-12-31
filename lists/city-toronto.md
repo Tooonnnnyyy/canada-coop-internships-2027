@@ -9,9 +9,9 @@ All roles in Toronto.
 | Company | Role | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | [Clutch](https://job-boards.greenhouse.io/clutch) | Jr. Accounts Payable Analyst | Toronto, ON | Junior | 2026-12-29 **New** | [Apply](https://job-boards.greenhouse.io/clutch/jobs/6308284004) |
-| [Float](https://jobs.ashbyhq.com/float) | Internship Program | Toronto, ON | Co-op/Intern | 2026-12-23 **New** | [Apply](https://jobs.ashbyhq.com/Float/0b14d440-6cfa-4d26-bf03-dbc303264fa4) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Guidance, Navigation and Control \(GNC\) Software Intern \(May 2027\) \(8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) |
-| [Kepler Communications](https://jobs.lever.co/kepler) | Systems Verification and Validation Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 **New** | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |
+| [Float](https://jobs.ashbyhq.com/float) | Internship Program | Toronto, ON | Co-op/Intern | 2026-12-23 | [Apply](https://jobs.ashbyhq.com/Float/0b14d440-6cfa-4d26-bf03-dbc303264fa4) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Guidance, Navigation and Control \(GNC\) Software Intern \(May 2027\) \(8 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) |
+| [Kepler Communications](https://jobs.lever.co/kepler) | Systems Verification and Validation Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | Mechanical Analysis Intern \(May 2027\) \(12 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-22 | [Apply](https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05) |
 | [MongoDB](https://job-boards.greenhouse.io/mongodb) | 2027 - Sales Intern, Toronto | Toronto, ON | Co-op/Intern | 2026-12-22 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) |
 | [Kepler Communications](https://jobs.lever.co/kepler) | RF Engineering Intern \(May 2027\) \(8-16 months\) | Toronto, ON | Co-op/Intern (Summer 2027) | 2026-12-16 | [Apply](https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31) |
